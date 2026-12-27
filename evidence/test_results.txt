@@ -1,0 +1,42 @@
+test_aggregate_no_student_fields (test_veridistrict.EducationTests.test_aggregate_no_student_fields) ... ok
+test_duplicate_exercise (test_veridistrict.EducationTests.test_duplicate_exercise) ... ok
+test_fraction_bounds_and_types (test_veridistrict.EducationTests.test_fraction_bounds_and_types) ... ok
+test_genuine_vendor_variants (test_veridistrict.EducationTests.test_genuine_vendor_variants) ... ok
+test_reject_unexpected_field_and_prompt_injection (test_veridistrict.EducationTests.test_reject_unexpected_field_and_prompt_injection) ... ok
+test_six_fixtures (test_veridistrict.EducationTests.test_six_fixtures) ... ok
+test_tie_break (test_veridistrict.EducationTests.test_tie_break) ... ok
+test_wrong_hash_stats_answer_and_operation (test_veridistrict.EducationTests.test_wrong_hash_stats_answer_and_operation) ... ok
+test_discovery_independent_auditor (test_veridistrict.GatewayTests.test_discovery_independent_auditor) ... ok
+test_duplicate_audit_does_not_change_reputation (test_veridistrict.GatewayTests.test_duplicate_audit_does_not_change_reputation) ... ok
+test_expired_valid_grant (test_veridistrict.GatewayTests.test_expired_valid_grant) ... ok
+test_forged_audit (test_veridistrict.GatewayTests.test_forged_audit) ... ok
+test_grant_revocation_and_expiry (test_veridistrict.GatewayTests.test_grant_revocation_and_expiry) ... ok
+test_grant_tampering (test_veridistrict.GatewayTests.test_grant_tampering) ... ok
+test_invalid_signature_does_not_log_raw_metadata (test_veridistrict.GatewayTests.test_invalid_signature_does_not_log_raw_metadata) ... ok
+test_malformed_artifact_safe_retry (test_veridistrict.GatewayTests.test_malformed_artifact_safe_retry) ... ok
+test_no_eligible_auditor (test_veridistrict.GatewayTests.test_no_eligible_auditor) ... ok
+test_no_eligible_vendor (test_veridistrict.GatewayTests.test_no_eligible_vendor) ... ok
+test_old_timestamp_and_nonce (test_veridistrict.GatewayTests.test_old_timestamp_and_nonce) ... ok
+test_replay (test_veridistrict.GatewayTests.test_replay) ... ok
+test_review_not_ranking_signal (test_veridistrict.GatewayTests.test_review_not_ranking_signal) ... ok
+test_signed_receipt (test_veridistrict.GatewayTests.test_signed_receipt) ... ok
+test_stop_after_submit (test_veridistrict.GatewayTests.test_stop_after_submit) ... ok
+test_stop_before_submit (test_veridistrict.GatewayTests.test_stop_before_submit) ... ok
+test_tampered_message (test_veridistrict.GatewayTests.test_tampered_message) ... ok
+test_unauthorized_action (test_veridistrict.GatewayTests.test_unauthorized_action) ... ok
+test_unknown_dataset (test_veridistrict.GatewayTests.test_unknown_dataset) ... ok
+test_wrong_aggregate (test_veridistrict.GatewayTests.test_wrong_aggregate) ... ok
+test_wrong_auditor (test_veridistrict.GatewayTests.test_wrong_auditor) ... ok
+test_wrong_grant (test_veridistrict.GatewayTests.test_wrong_grant) ... ok
+test_wrong_recipient (test_veridistrict.GatewayTests.test_wrong_recipient) ... ok
+test_wrong_worker (test_veridistrict.GatewayTests.test_wrong_worker) ... ok
+test_bad_work (test_veridistrict.ScenarioTests.test_bad_work) ... ok
+test_fake_reviews (test_veridistrict.ScenarioTests.test_fake_reviews) ... ok
+test_human_stop (test_veridistrict.ScenarioTests.test_human_stop) ... ok
+test_impersonation (test_veridistrict.ScenarioTests.test_impersonation) ... ok
+test_normal (test_veridistrict.ScenarioTests.test_normal) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.284s
+
+OK

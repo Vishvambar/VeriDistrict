@@ -1,0 +1,9 @@
+Cloud verification: Python 3.12.16, cryptography 50.0.0.
+- CLI: all five scenario gates passed, including six synthetic class fixtures.
+- Test discovery: 37 tests passed.
+- Local dashboard: HTTP GET / returned 200; /state returned four agents; POST start -> stop -> late result rejected; bad-work scenario passed; start -> continue produced COMPLETE.
+- Fresh copied source directory: created a venv with --system-site-packages to reuse the already installed cryptography dependency; all 5 scenario gates and 37 tests passed there; pip check reported no broken requirements.
+- Package download in a completely dependency-free environment was not verified; the documented pip install requires installing cryptography before offline execution.
+- scenario_console.txt and scenario_results.json come from separate actual executions. Initial 0.5/0.5 ties are resolved by stable agent identity within each fresh network; either vendor may therefore win initially. All decisions and score deltas are reproducible.
+- No real learner data, API credentials, external model calls, or repository writes were used in the build.
+- Candidate's own live edit, personal understanding, recording and final submission remain pending.

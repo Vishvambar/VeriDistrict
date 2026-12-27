@@ -1,0 +1,4039 @@
+[
+  {
+    "scenario": "normal",
+    "pass": true,
+    "datasets": [
+      {
+        "dataset": "class-1",
+        "skill": "fraction_add",
+        "mastery": [
+          {
+            "mastered": 5,
+            "skill": "fraction_add",
+            "total": 30
+          },
+          {
+            "mastered": 26,
+            "skill": "fraction_subtract",
+            "total": 30
+          },
+          {
+            "mastered": 28,
+            "skill": "fraction_multiply",
+            "total": 30
+          },
+          {
+            "mastered": 26,
+            "skill": "fraction_divide",
+            "total": 30
+          }
+        ],
+        "provider": "MathCraft",
+        "pass": true,
+        "receipt_signature_verified": true
+      },
+      {
+        "dataset": "class-2",
+        "skill": "fraction_subtract",
+        "mastery": [
+          {
+            "mastered": 28,
+            "skill": "fraction_add",
+            "total": 30
+          },
+          {
+            "mastered": 7,
+            "skill": "fraction_subtract",
+            "total": 30
+          },
+          {
+            "mastered": 28,
+            "skill": "fraction_multiply",
+            "total": 30
+          },
+          {
+            "mastered": 28,
+            "skill": "fraction_divide",
+            "total": 30
+          }
+        ],
+        "provider": "MathCraft",
+        "pass": true,
+        "receipt_signature_verified": true
+      },
+      {
+        "dataset": "class-3",
+        "skill": "fraction_multiply",
+        "mastery": [
+          {
+            "mastered": 30,
+            "skill": "fraction_add",
+            "total": 30
+          },
+          {
+            "mastered": 26,
+            "skill": "fraction_subtract",
+            "total": 30
+          },
+          {
+            "mastered": 7,
+            "skill": "fraction_multiply",
+            "total": 30
+          },
+          {
+            "mastered": 27,
+            "skill": "fraction_divide",
+            "total": 30
+          }
+        ],
+        "provider": "MathCraft",
+        "pass": true,
+        "receipt_signature_verified": true
+      },
+      {
+        "dataset": "class-4",
+        "skill": "fraction_divide",
+        "mastery": [
+          {
+            "mastered": 28,
+            "skill": "fraction_add",
+            "total": 30
+          },
+          {
+            "mastered": 28,
+            "skill": "fraction_subtract",
+            "total": 30
+          },
+          {
+            "mastered": 25,
+            "skill": "fraction_multiply",
+            "total": 30
+          },
+          {
+            "mastered": 4,
+            "skill": "fraction_divide",
+            "total": 30
+          }
+        ],
+        "provider": "MathCraft",
+        "pass": true,
+        "receipt_signature_verified": true
+      },
+      {
+        "dataset": "class-5",
+        "skill": "fraction_add",
+        "mastery": [
+          {
+            "mastered": 3,
+            "skill": "fraction_add",
+            "total": 30
+          },
+          {
+            "mastered": 29,
+            "skill": "fraction_subtract",
+            "total": 30
+          },
+          {
+            "mastered": 29,
+            "skill": "fraction_multiply",
+            "total": 30
+          },
+          {
+            "mastered": 28,
+            "skill": "fraction_divide",
+            "total": 30
+          }
+        ],
+        "provider": "MathCraft",
+        "pass": true,
+        "receipt_signature_verified": true
+      },
+      {
+        "dataset": "class-6",
+        "skill": "fraction_add",
+        "mastery": [
+          {
+            "mastered": 10,
+            "skill": "fraction_add",
+            "total": 30
+          },
+          {
+            "mastered": 10,
+            "skill": "fraction_subtract",
+            "total": 30
+          },
+          {
+            "mastered": 29,
+            "skill": "fraction_multiply",
+            "total": 30
+          },
+          {
+            "mastered": 28,
+            "skill": "fraction_divide",
+            "total": 30
+          }
+        ],
+        "provider": "MathCraft",
+        "pass": true,
+        "receipt_signature_verified": true
+      }
+    ],
+    "state": {
+      "agents": [
+        {
+          "id": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "owner_id": "district",
+          "name": "RosterGap",
+          "capabilities": [
+            "class_analytics"
+          ],
+          "scopes": [
+            "CREATE_TASK",
+            "DISCOVER",
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "owner_id": "mathcraft",
+          "name": "MathCraft",
+          "capabilities": [
+            "math_intervention_v1"
+          ],
+          "scopes": [
+            "SUBMIT_ARTIFACT"
+          ],
+          "active": 1,
+          "score": 0.875,
+          "successes": 6,
+          "failures": 0
+        },
+        {
+          "id": "agent:e44021ccfa637e4a8adb93c917b1be76036791bc7a13fc7541f8f2f690de0d95",
+          "owner_id": "quickprep",
+          "name": "QuickPrep",
+          "capabilities": [
+            "math_intervention_v1"
+          ],
+          "scopes": [
+            "SUBMIT_ARTIFACT"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "owner_id": "board",
+          "name": "ComplianceAudit",
+          "capabilities": [
+            "verify_math_v1"
+          ],
+          "scopes": [
+            "AUDIT"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        }
+      ],
+      "tasks": [
+        {
+          "id": "task-d92141e380cb5676",
+          "requester": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-1",
+            "source_hash": "716ecc49c80ba35f359005a0bc3bf6ca43b0c674bd069ccbaad3631c81604123",
+            "statistics": [
+              {
+                "mastered": 5,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_add"
+          },
+          "source_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 4,
+                  "n": 5
+                },
+                "left": {
+                  "d": 2,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 4,
+                  "n": 3
+                }
+              },
+              {
+                "answer": {
+                  "d": 5,
+                  "n": 14
+                },
+                "left": {
+                  "d": 5,
+                  "n": 4
+                },
+                "op": "add",
+                "right": {
+                  "d": 1,
+                  "n": 2
+                }
+              },
+              {
+                "answer": {
+                  "d": 3,
+                  "n": 5
+                },
+                "left": {
+                  "d": 3,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 3,
+                  "n": 4
+                }
+              },
+              {
+                "answer": {
+                  "d": 15,
+                  "n": 19
+                },
+                "left": {
+                  "d": 3,
+                  "n": 2
+                },
+                "op": "add",
+                "right": {
+                  "d": 5,
+                  "n": 3
+                }
+              },
+              {
+                "answer": {
+                  "d": 24,
+                  "n": 43
+                },
+                "left": {
+                  "d": 6,
+                  "n": 7
+                },
+                "op": "add",
+                "right": {
+                  "d": 8,
+                  "n": 5
+                }
+              }
+            ],
+            "mastered": 5,
+            "skill": "fraction_add",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        },
+        {
+          "id": "task-505fcec90fa67812",
+          "requester": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-2",
+            "source_hash": "d83eaed4626b4fd5fbc4872e614339ad9fff6bc52ca8e6481db278c0b688345f",
+            "statistics": [
+              {
+                "mastered": 28,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 7,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_subtract"
+          },
+          "source_hash": "b98fb81450fdc2fdc7f4f8b6707432beaf99e1192887110b00c017c451fc5c74",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "b98fb81450fdc2fdc7f4f8b6707432beaf99e1192887110b00c017c451fc5c74",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 4,
+                  "n": -3
+                },
+                "left": {
+                  "d": 1,
+                  "n": 1
+                },
+                "op": "sub",
+                "right": {
+                  "d": 4,
+                  "n": 7
+                }
+              },
+              {
+                "answer": {
+                  "d": 110,
+                  "n": -17
+                },
+                "left": {
+                  "d": 11,
+                  "n": 6
+                },
+                "op": "sub",
+                "right": {
+                  "d": 10,
+                  "n": 7
+                }
+              },
+              {
+                "answer": {
+                  "d": 12,
+                  "n": 7
+                },
+                "left": {
+                  "d": 1,
+                  "n": 1
+                },
+                "op": "sub",
+                "right": {
+                  "d": 12,
+                  "n": 5
+                }
+              },
+              {
+                "answer": {
+                  "d": 5,
+                  "n": -4
+                },
+                "left": {
+                  "d": 5,
+                  "n": 1
+                },
+                "op": "sub",
+                "right": {
+                  "d": 1,
+                  "n": 1
+                }
+              },
+              {
+                "answer": {
+                  "d": 66,
+                  "n": 13
+                },
+                "left": {
+                  "d": 11,
+                  "n": 4
+                },
+                "op": "sub",
+                "right": {
+                  "d": 6,
+                  "n": 1
+                }
+              }
+            ],
+            "mastered": 7,
+            "skill": "fraction_subtract",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        },
+        {
+          "id": "task-55825f765bbbc251",
+          "requester": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-3",
+            "source_hash": "bdb5ac36865ca3d5ca2a5e88a52c5f624e41899aef6bb922feb8037b8a09e0a1",
+            "statistics": [
+              {
+                "mastered": 30,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 7,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 27,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_multiply"
+          },
+          "source_hash": "0868d1931a5c4fd12104d235bf3b92b6747e3d228b645ec90cd82edce2e6cd9e",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "0868d1931a5c4fd12104d235bf3b92b6747e3d228b645ec90cd82edce2e6cd9e",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 44,
+                  "n": 7
+                },
+                "left": {
+                  "d": 11,
+                  "n": 7
+                },
+                "op": "mul",
+                "right": {
+                  "d": 4,
+                  "n": 1
+                }
+              },
+              {
+                "answer": {
+                  "d": 18,
+                  "n": 7
+                },
+                "left": {
+                  "d": 9,
+                  "n": 7
+                },
+                "op": "mul",
+                "right": {
+                  "d": 2,
+                  "n": 1
+                }
+              },
+              {
+                "answer": {
+                  "d": 40,
+                  "n": 3
+                },
+                "left": {
+                  "d": 10,
+                  "n": 1
+                },
+                "op": "mul",
+                "right": {
+                  "d": 4,
+                  "n": 3
+                }
+              },
+              {
+                "answer": {
+                  "d": 7,
+                  "n": 16
+                },
+                "left": {
+                  "d": 1,
+                  "n": 2
+                },
+                "op": "mul",
+                "right": {
+                  "d": 7,
+                  "n": 8
+                }
+              },
+              {
+                "answer": {
+                  "d": 10,
+                  "n": 1
+                },
+                "left": {
+                  "d": 6,
+                  "n": 1
+                },
+                "op": "mul",
+                "right": {
+                  "d": 5,
+                  "n": 3
+                }
+              }
+            ],
+            "mastered": 7,
+            "skill": "fraction_multiply",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        },
+        {
+          "id": "task-dae972c6cd93754c",
+          "requester": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-4",
+            "source_hash": "10d45aefb3f802a5689f16e05cd06d12bc4ddf92629c9c63fdfbe1df81a581b7",
+            "statistics": [
+              {
+                "mastered": 28,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 25,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 4,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_divide"
+          },
+          "source_hash": "eb870b3eb92f420d5632fa1242821a77d8b029bdb2c6c243a4e48ae542ecdb53",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "eb870b3eb92f420d5632fa1242821a77d8b029bdb2c6c243a4e48ae542ecdb53",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 3,
+                  "n": 4
+                },
+                "left": {
+                  "d": 9,
+                  "n": 8
+                },
+                "op": "div",
+                "right": {
+                  "d": 3,
+                  "n": 2
+                }
+              },
+              {
+                "answer": {
+                  "d": 5,
+                  "n": 4
+                },
+                "left": {
+                  "d": 2,
+                  "n": 1
+                },
+                "op": "div",
+                "right": {
+                  "d": 8,
+                  "n": 5
+                }
+              },
+              {
+                "answer": {
+                  "d": 4,
+                  "n": 3
+                },
+                "left": {
+                  "d": 2,
+                  "n": 1
+                },
+                "op": "div",
+                "right": {
+                  "d": 3,
+                  "n": 2
+                }
+              },
+              {
+                "answer": {
+                  "d": 11,
+                  "n": 24
+                },
+                "left": {
+                  "d": 11,
+                  "n": 2
+                },
+                "op": "div",
+                "right": {
+                  "d": 12,
+                  "n": 1
+                }
+              },
+              {
+                "answer": {
+                  "d": 3,
+                  "n": 4
+                },
+                "left": {
+                  "d": 5,
+                  "n": 4
+                },
+                "op": "div",
+                "right": {
+                  "d": 5,
+                  "n": 3
+                }
+              }
+            ],
+            "mastered": 4,
+            "skill": "fraction_divide",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        },
+        {
+          "id": "task-37adef4e1c6a8b20",
+          "requester": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-5",
+            "source_hash": "d34b52dc5a18d5f2719a0a233a1df579ebc933412e8cf3229053a91f7cf06a14",
+            "statistics": [
+              {
+                "mastered": 3,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 29,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 29,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_add"
+          },
+          "source_hash": "4832e67eedd7996ef2a29784131374eb22db0522c920de1d9dd970de20376604",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "4832e67eedd7996ef2a29784131374eb22db0522c920de1d9dd970de20376604",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 3,
+                  "n": 5
+                },
+                "left": {
+                  "d": 6,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 2,
+                  "n": 3
+                }
+              },
+              {
+                "answer": {
+                  "d": 18,
+                  "n": 13
+                },
+                "left": {
+                  "d": 2,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 9,
+                  "n": 2
+                }
+              },
+              {
+                "answer": {
+                  "d": 2,
+                  "n": 9
+                },
+                "left": {
+                  "d": 1,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 2,
+                  "n": 7
+                }
+              },
+              {
+                "answer": {
+                  "d": 8,
+                  "n": 23
+                },
+                "left": {
+                  "d": 8,
+                  "n": 7
+                },
+                "op": "add",
+                "right": {
+                  "d": 1,
+                  "n": 2
+                }
+              },
+              {
+                "answer": {
+                  "d": 15,
+                  "n": 14
+                },
+                "left": {
+                  "d": 5,
+                  "n": 3
+                },
+                "op": "add",
+                "right": {
+                  "d": 3,
+                  "n": 1
+                }
+              }
+            ],
+            "mastered": 3,
+            "skill": "fraction_add",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        },
+        {
+          "id": "task-1f22964aac5a141d",
+          "requester": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-6",
+            "source_hash": "014a625694d9a5372e05944943d45ad66c9990405fdea2a04b401a7199d80566",
+            "statistics": [
+              {
+                "mastered": 10,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 10,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 29,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_add"
+          },
+          "source_hash": "5158f025f63be78114b928237173034bc695b2e4aa3a14322d482bd09e702a91",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "5158f025f63be78114b928237173034bc695b2e4aa3a14322d482bd09e702a91",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 36,
+                  "n": 37
+                },
+                "left": {
+                  "d": 9,
+                  "n": 4
+                },
+                "op": "add",
+                "right": {
+                  "d": 12,
+                  "n": 7
+                }
+              },
+              {
+                "answer": {
+                  "d": 55,
+                  "n": 52
+                },
+                "left": {
+                  "d": 5,
+                  "n": 2
+                },
+                "op": "add",
+                "right": {
+                  "d": 11,
+                  "n": 6
+                }
+              },
+              {
+                "answer": {
+                  "d": 18,
+                  "n": 25
+                },
+                "left": {
+                  "d": 2,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 9,
+                  "n": 8
+                }
+              },
+              {
+                "answer": {
+                  "d": 66,
+                  "n": 17
+                },
+                "left": {
+                  "d": 11,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 6,
+                  "n": 1
+                }
+              },
+              {
+                "answer": {
+                  "d": 90,
+                  "n": 83
+                },
+                "left": {
+                  "d": 9,
+                  "n": 2
+                },
+                "op": "add",
+                "right": {
+                  "d": 10,
+                  "n": 7
+                }
+              }
+            ],
+            "mastered": 10,
+            "skill": "fraction_add",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        }
+      ],
+      "attempts": [
+        {
+          "id": "attempt-2935f79d156a49c5",
+          "task_id": "task-d92141e380cb5676",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "state": "ACCEPTED",
+          "artifact_hash": "625c865dd9c5585b2326255f6f4e855f822fd228918a0d202db64da44e1ad2ad",
+          "errors": []
+        },
+        {
+          "id": "attempt-eedaf7d98fe15870",
+          "task_id": "task-505fcec90fa67812",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "state": "ACCEPTED",
+          "artifact_hash": "a5190d3959e5d26b4e7d56ab29a7bf2ed7b8897cf00754c4fdc2d3ac1a174088",
+          "errors": []
+        },
+        {
+          "id": "attempt-975b1449ff1b0679",
+          "task_id": "task-55825f765bbbc251",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "state": "ACCEPTED",
+          "artifact_hash": "0010fb2c7b9e225ab60413609aaeabf13b24e1a9036cc5f9dbc4a67b0458b2a7",
+          "errors": []
+        },
+        {
+          "id": "attempt-b4853c6c1c5dd1e0",
+          "task_id": "task-dae972c6cd93754c",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "state": "ACCEPTED",
+          "artifact_hash": "cea60d63f2bf44edcd8d23f20ce6a3eb2d669f57c46b59a8632365414e7d5a0f",
+          "errors": []
+        },
+        {
+          "id": "attempt-1d31ae10a8af4d9f",
+          "task_id": "task-37adef4e1c6a8b20",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "state": "ACCEPTED",
+          "artifact_hash": "4cf06c1944b9a5d7419a4804c5413c17e8a2c8e9ee5b59618ab0b6393cecc920",
+          "errors": []
+        },
+        {
+          "id": "attempt-9a593e9a71d0bbbb",
+          "task_id": "task-1f22964aac5a141d",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "state": "ACCEPTED",
+          "artifact_hash": "bcde961af9fb9de5fa86df3687a4bd890e17680ed6361c6e7a099afde6dce5d6",
+          "errors": []
+        }
+      ],
+      "receipts": [
+        {
+          "attempt_id": "attempt-2935f79d156a49c5",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "625c865dd9c5585b2326255f6f4e855f822fd228918a0d202db64da44e1ad2ad",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "ce8055e54812b357e56e3b90bc0b24cd44d2626415782adbf8caa674e0b098ed087e20caf32f80d1f7d26e6e591827bc895b0d9fd7f4734b9265c4a09efe3500"
+        },
+        {
+          "attempt_id": "attempt-eedaf7d98fe15870",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "a5190d3959e5d26b4e7d56ab29a7bf2ed7b8897cf00754c4fdc2d3ac1a174088",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "893e2f0af7f7d7bd6611f09eceddaa065fb4cdcd40d42c522b9bae4c500b5f69abbd20a6594b6fd7b294902f81120a7a4393e4e8129537e80012f5707abe610f"
+        },
+        {
+          "attempt_id": "attempt-975b1449ff1b0679",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "0010fb2c7b9e225ab60413609aaeabf13b24e1a9036cc5f9dbc4a67b0458b2a7",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "05b51b44c77313bae15824add10b1f1a8b19bc77fb0ff1408cf81a7cf26a626fc7e44c9b33c3138fea0c9fb324c590eeb6e8333dc93ea9277e1fc786c3a4220d"
+        },
+        {
+          "attempt_id": "attempt-b4853c6c1c5dd1e0",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "cea60d63f2bf44edcd8d23f20ce6a3eb2d669f57c46b59a8632365414e7d5a0f",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "e05ab6029cd8ec0974ae9b1c15b81a0f45f142ba7ab32fef2e4f583facb1861c6356f423afe684b2c0f111aaa540a6a5b9ffe9d53b03fda9c85e473477c38900"
+        },
+        {
+          "attempt_id": "attempt-1d31ae10a8af4d9f",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "4cf06c1944b9a5d7419a4804c5413c17e8a2c8e9ee5b59618ab0b6393cecc920",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "7d986ccc4725273d2bc19c67596bab1f87660acbd429f2b977c129fe0d92e222139381a5f1a56c0d0ef0153f5ef17bbf37c16d979efe5dd1d7c0166b51661302"
+        },
+        {
+          "attempt_id": "attempt-9a593e9a71d0bbbb",
+          "provider": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "auditor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "bcde961af9fb9de5fa86df3687a4bd890e17680ed6361c6e7a099afde6dce5d6",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "4a7e8a3cc169a0fbf83143fcbbde6b4cd88653bafd448f9da258f0e41e1c5dc33298c61a0e967d91811d3cf033eb41c3cb7024f41337d782e38432f94a9d2208"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "ts": 1798404688.7767394,
+          "task_id": null,
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "district"
+          }
+        },
+        {
+          "seq": 2,
+          "ts": 1798404688.7773092,
+          "task_id": null,
+          "actor": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "mathcraft"
+          }
+        },
+        {
+          "seq": 3,
+          "ts": 1798404688.7775917,
+          "task_id": null,
+          "actor": "agent:e44021ccfa637e4a8adb93c917b1be76036791bc7a13fc7541f8f2f690de0d95",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "quickprep"
+          }
+        },
+        {
+          "seq": 4,
+          "ts": 1798404688.7778466,
+          "task_id": null,
+          "actor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "board"
+          }
+        },
+        {
+          "seq": 5,
+          "ts": 1798404688.7791674,
+          "task_id": "task-d92141e380cb5676",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+            "dataset": "class-1"
+          }
+        },
+        {
+          "seq": 6,
+          "ts": 1798404688.780143,
+          "task_id": "task-d92141e380cb5676",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.5
+              },
+              {
+                "agent": "agent:e44021ccfa637e4a8adb93c917b1be76036791bc7a13fc7541f8f2f690de0d95",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.5
+              }
+            ],
+            "selected": "MathCraft"
+          }
+        },
+        {
+          "seq": 7,
+          "ts": 1798404688.7809892,
+          "task_id": "task-d92141e380cb5676",
+          "actor": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "625c865dd9c5585b2326255f6f4e855f822fd228918a0d202db64da44e1ad2ad"
+          }
+        },
+        {
+          "seq": 8,
+          "ts": 1798404688.7838006,
+          "task_id": "task-d92141e380cb5676",
+          "actor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.6666666666666666,
+            "score_before": 0.5,
+            "verdict": "ACCEPTED"
+          }
+        },
+        {
+          "seq": 9,
+          "ts": 1798404688.7863135,
+          "task_id": "task-505fcec90fa67812",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "b98fb81450fdc2fdc7f4f8b6707432beaf99e1192887110b00c017c451fc5c74",
+            "dataset": "class-2"
+          }
+        },
+        {
+          "seq": 10,
+          "ts": 1798404688.787517,
+          "task_id": "task-505fcec90fa67812",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.6666666666666666
+              },
+              {
+                "agent": "agent:e44021ccfa637e4a8adb93c917b1be76036791bc7a13fc7541f8f2f690de0d95",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.5
+              }
+            ],
+            "selected": "MathCraft"
+          }
+        },
+        {
+          "seq": 11,
+          "ts": 1798404688.7883873,
+          "task_id": "task-505fcec90fa67812",
+          "actor": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "a5190d3959e5d26b4e7d56ab29a7bf2ed7b8897cf00754c4fdc2d3ac1a174088"
+          }
+        },
+        {
+          "seq": 12,
+          "ts": 1798404688.789283,
+          "task_id": "task-505fcec90fa67812",
+          "actor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.75,
+            "score_before": 0.6666666666666666,
+            "verdict": "ACCEPTED"
+          }
+        },
+        {
+          "seq": 13,
+          "ts": 1798404688.7915595,
+          "task_id": "task-55825f765bbbc251",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "0868d1931a5c4fd12104d235bf3b92b6747e3d228b645ec90cd82edce2e6cd9e",
+            "dataset": "class-3"
+          }
+        },
+        {
+          "seq": 14,
+          "ts": 1798404688.7921424,
+          "task_id": "task-55825f765bbbc251",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.75
+              },
+              {
+                "agent": "agent:e44021ccfa637e4a8adb93c917b1be76036791bc7a13fc7541f8f2f690de0d95",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.5
+              }
+            ],
+            "selected": "MathCraft"
+          }
+        },
+        {
+          "seq": 15,
+          "ts": 1798404688.7928522,
+          "task_id": "task-55825f765bbbc251",
+          "actor": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "0010fb2c7b9e225ab60413609aaeabf13b24e1a9036cc5f9dbc4a67b0458b2a7"
+          }
+        },
+        {
+          "seq": 16,
+          "ts": 1798404688.7937531,
+          "task_id": "task-55825f765bbbc251",
+          "actor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.8,
+            "score_before": 0.75,
+            "verdict": "ACCEPTED"
+          }
+        },
+        {
+          "seq": 17,
+          "ts": 1798404688.7957556,
+          "task_id": "task-dae972c6cd93754c",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "eb870b3eb92f420d5632fa1242821a77d8b029bdb2c6c243a4e48ae542ecdb53",
+            "dataset": "class-4"
+          }
+        },
+        {
+          "seq": 18,
+          "ts": 1798404688.796346,
+          "task_id": "task-dae972c6cd93754c",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.8
+              },
+              {
+                "agent": "agent:e44021ccfa637e4a8adb93c917b1be76036791bc7a13fc7541f8f2f690de0d95",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.5
+              }
+            ],
+            "selected": "MathCraft"
+          }
+        },
+        {
+          "seq": 19,
+          "ts": 1798404688.8019357,
+          "task_id": "task-dae972c6cd93754c",
+          "actor": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "cea60d63f2bf44edcd8d23f20ce6a3eb2d669f57c46b59a8632365414e7d5a0f"
+          }
+        },
+        {
+          "seq": 20,
+          "ts": 1798404688.8034527,
+          "task_id": "task-dae972c6cd93754c",
+          "actor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.8333333333333334,
+            "score_before": 0.8,
+            "verdict": "ACCEPTED"
+          }
+        },
+        {
+          "seq": 21,
+          "ts": 1798404688.810228,
+          "task_id": "task-37adef4e1c6a8b20",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "4832e67eedd7996ef2a29784131374eb22db0522c920de1d9dd970de20376604",
+            "dataset": "class-5"
+          }
+        },
+        {
+          "seq": 22,
+          "ts": 1798404688.8107991,
+          "task_id": "task-37adef4e1c6a8b20",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.8333333333333334
+              },
+              {
+                "agent": "agent:e44021ccfa637e4a8adb93c917b1be76036791bc7a13fc7541f8f2f690de0d95",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.5
+              }
+            ],
+            "selected": "MathCraft"
+          }
+        },
+        {
+          "seq": 23,
+          "ts": 1798404688.8115659,
+          "task_id": "task-37adef4e1c6a8b20",
+          "actor": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "4cf06c1944b9a5d7419a4804c5413c17e8a2c8e9ee5b59618ab0b6393cecc920"
+          }
+        },
+        {
+          "seq": 24,
+          "ts": 1798404688.812441,
+          "task_id": "task-37adef4e1c6a8b20",
+          "actor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.8571428571428571,
+            "score_before": 0.8333333333333334,
+            "verdict": "ACCEPTED"
+          }
+        },
+        {
+          "seq": 25,
+          "ts": 1798404688.8139236,
+          "task_id": "task-1f22964aac5a141d",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "5158f025f63be78114b928237173034bc695b2e4aa3a14322d482bd09e702a91",
+            "dataset": "class-6"
+          }
+        },
+        {
+          "seq": 26,
+          "ts": 1798404688.8145208,
+          "task_id": "task-1f22964aac5a141d",
+          "actor": "agent:0e4cfacdba7d524f1cf9ecec720a52266835e1d17418d6f09fd24d90b309f166",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.8571428571428571
+              },
+              {
+                "agent": "agent:e44021ccfa637e4a8adb93c917b1be76036791bc7a13fc7541f8f2f690de0d95",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.5
+              }
+            ],
+            "selected": "MathCraft"
+          }
+        },
+        {
+          "seq": 27,
+          "ts": 1798404688.8170583,
+          "task_id": "task-1f22964aac5a141d",
+          "actor": "agent:293df6c62722e05daf487dc43593d7c258e3f5a377f57e9d811c90d9059ab83b",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "bcde961af9fb9de5fa86df3687a4bd890e17680ed6361c6e7a099afde6dce5d6"
+          }
+        },
+        {
+          "seq": 28,
+          "ts": 1798404688.8178868,
+          "task_id": "task-1f22964aac5a141d",
+          "actor": "agent:8dcbce745a16c3521948bac6e72acd417ea7a1b9c92e86fc5d96136d8244354c",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.875,
+            "score_before": 0.8571428571428571,
+            "verdict": "ACCEPTED"
+          }
+        }
+      ],
+      "receipt_public_key": "71658367dbd6e878b0605d2bce86430e81a4d60add7334f84178e128e9458c00",
+      "receipt_count": 6
+    }
+  },
+  {
+    "scenario": "impersonation",
+    "pass": true,
+    "attempt": "wrong key claiming chosen vendor's identity, then replay of genuine envelope",
+    "victim": "QuickPrep",
+    "spoof": {
+      "ok": false,
+      "code": "INVALID_SIGNATURE"
+    },
+    "replay": {
+      "ok": false,
+      "code": "REPLAY_DETECTED"
+    },
+    "score_before": 0.5,
+    "score_after_attack": 0.5,
+    "legitimate_completion": {
+      "ok": true,
+      "receipt": {
+        "attempt_id": "attempt-20d004d9317f9c9c",
+        "provider": "agent:6ffde66959a42c4d5813c26148ee244d04b26b7149821f03e65b384ff5573e27",
+        "auditor": "agent:76d037882ae15b2002bcb776920997805cdd5206fa449017873fed9d332d8f4f",
+        "verdict": "ACCEPTED",
+        "artifact_hash": "7b6a5b98f4e020fa13256eaf70bdca1b3920298c49fc13cee5049955faec709e",
+        "reasons": [],
+        "issued_at": 1798404688,
+        "signature": "0fedf707a48558328d09eac5f19f93bfa915711c2d519a8ca473b74cb7b6991e2853d0321b57591a99e62a81d2923f581602083cc3cd80a6afe82341be127400"
+      },
+      "log": {
+        "verdict": "ACCEPTED",
+        "errors": [],
+        "score_before": 0.5,
+        "score_after": 0.6666666666666666
+      }
+    },
+    "state": {
+      "agents": [
+        {
+          "id": "agent:53ef6e032d731ece542ffd72db82ddaf858924c3e02df33bf4c90d92010be4c9",
+          "owner_id": "district",
+          "name": "RosterGap",
+          "capabilities": [
+            "class_analytics"
+          ],
+          "scopes": [
+            "CREATE_TASK",
+            "DISCOVER",
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:cca73919fe5eb27c97299eaedb913e2339abd15545a23a783ea95e224d5f9c68",
+          "owner_id": "mathcraft",
+          "name": "MathCraft",
+          "capabilities": [
+            "math_intervention_v1"
+          ],
+          "scopes": [
+            "SUBMIT_ARTIFACT"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:6ffde66959a42c4d5813c26148ee244d04b26b7149821f03e65b384ff5573e27",
+          "owner_id": "quickprep",
+          "name": "QuickPrep",
+          "capabilities": [
+            "math_intervention_v1"
+          ],
+          "scopes": [
+            "SUBMIT_ARTIFACT"
+          ],
+          "active": 1,
+          "score": 0.6666666666666666,
+          "successes": 1,
+          "failures": 0
+        },
+        {
+          "id": "agent:76d037882ae15b2002bcb776920997805cdd5206fa449017873fed9d332d8f4f",
+          "owner_id": "board",
+          "name": "ComplianceAudit",
+          "capabilities": [
+            "verify_math_v1"
+          ],
+          "scopes": [
+            "AUDIT"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        }
+      ],
+      "tasks": [
+        {
+          "id": "task-fbb910fa7ace450e",
+          "requester": "agent:53ef6e032d731ece542ffd72db82ddaf858924c3e02df33bf4c90d92010be4c9",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-1",
+            "source_hash": "716ecc49c80ba35f359005a0bc3bf6ca43b0c674bd069ccbaad3631c81604123",
+            "statistics": [
+              {
+                "mastered": 5,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_add"
+          },
+          "source_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 3,
+                  "n": 5
+                },
+                "left": {
+                  "d": 12,
+                  "n": 5
+                },
+                "op": "add",
+                "right": {
+                  "d": 4,
+                  "n": 5
+                }
+              },
+              {
+                "answer": {
+                  "d": 6,
+                  "n": 23
+                },
+                "left": {
+                  "d": 2,
+                  "n": 5
+                },
+                "op": "add",
+                "right": {
+                  "d": 3,
+                  "n": 4
+                }
+              },
+              {
+                "answer": {
+                  "d": 10,
+                  "n": 13
+                },
+                "left": {
+                  "d": 10,
+                  "n": 7
+                },
+                "op": "add",
+                "right": {
+                  "d": 5,
+                  "n": 3
+                }
+              },
+              {
+                "answer": {
+                  "d": 24,
+                  "n": 71
+                },
+                "left": {
+                  "d": 3,
+                  "n": 7
+                },
+                "op": "add",
+                "right": {
+                  "d": 8,
+                  "n": 5
+                }
+              },
+              {
+                "answer": {
+                  "d": 22,
+                  "n": 13
+                },
+                "left": {
+                  "d": 2,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 11,
+                  "n": 1
+                }
+              }
+            ],
+            "mastered": 5,
+            "skill": "fraction_add",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        }
+      ],
+      "attempts": [
+        {
+          "id": "attempt-20d004d9317f9c9c",
+          "task_id": "task-fbb910fa7ace450e",
+          "provider": "agent:6ffde66959a42c4d5813c26148ee244d04b26b7149821f03e65b384ff5573e27",
+          "auditor": "agent:76d037882ae15b2002bcb776920997805cdd5206fa449017873fed9d332d8f4f",
+          "state": "ACCEPTED",
+          "artifact_hash": "7b6a5b98f4e020fa13256eaf70bdca1b3920298c49fc13cee5049955faec709e",
+          "errors": []
+        }
+      ],
+      "receipts": [
+        {
+          "attempt_id": "attempt-20d004d9317f9c9c",
+          "provider": "agent:6ffde66959a42c4d5813c26148ee244d04b26b7149821f03e65b384ff5573e27",
+          "auditor": "agent:76d037882ae15b2002bcb776920997805cdd5206fa449017873fed9d332d8f4f",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "7b6a5b98f4e020fa13256eaf70bdca1b3920298c49fc13cee5049955faec709e",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "0fedf707a48558328d09eac5f19f93bfa915711c2d519a8ca473b74cb7b6991e2853d0321b57591a99e62a81d2923f581602083cc3cd80a6afe82341be127400"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "ts": 1798404688.8203082,
+          "task_id": null,
+          "actor": "agent:53ef6e032d731ece542ffd72db82ddaf858924c3e02df33bf4c90d92010be4c9",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "district"
+          }
+        },
+        {
+          "seq": 2,
+          "ts": 1798404688.8205862,
+          "task_id": null,
+          "actor": "agent:cca73919fe5eb27c97299eaedb913e2339abd15545a23a783ea95e224d5f9c68",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "mathcraft"
+          }
+        },
+        {
+          "seq": 3,
+          "ts": 1798404688.8208325,
+          "task_id": null,
+          "actor": "agent:6ffde66959a42c4d5813c26148ee244d04b26b7149821f03e65b384ff5573e27",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "quickprep"
+          }
+        },
+        {
+          "seq": 4,
+          "ts": 1798404688.821128,
+          "task_id": null,
+          "actor": "agent:76d037882ae15b2002bcb776920997805cdd5206fa449017873fed9d332d8f4f",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "board"
+          }
+        },
+        {
+          "seq": 5,
+          "ts": 1798404688.8219512,
+          "task_id": "task-fbb910fa7ace450e",
+          "actor": "agent:53ef6e032d731ece542ffd72db82ddaf858924c3e02df33bf4c90d92010be4c9",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+            "dataset": "class-1"
+          }
+        },
+        {
+          "seq": 6,
+          "ts": 1798404688.8226864,
+          "task_id": "task-fbb910fa7ace450e",
+          "actor": "agent:53ef6e032d731ece542ffd72db82ddaf858924c3e02df33bf4c90d92010be4c9",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:cca73919fe5eb27c97299eaedb913e2339abd15545a23a783ea95e224d5f9c68",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.5
+              },
+              {
+                "agent": "agent:6ffde66959a42c4d5813c26148ee244d04b26b7149821f03e65b384ff5573e27",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.5
+              }
+            ],
+            "selected": "QuickPrep"
+          }
+        },
+        {
+          "seq": 7,
+          "ts": 1798404688.8252923,
+          "task_id": null,
+          "actor": "unverified",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "INVALID_SIGNATURE",
+          "detail": {}
+        },
+        {
+          "seq": 8,
+          "ts": 1798404688.826018,
+          "task_id": "task-fbb910fa7ace450e",
+          "actor": "agent:6ffde66959a42c4d5813c26148ee244d04b26b7149821f03e65b384ff5573e27",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "7b6a5b98f4e020fa13256eaf70bdca1b3920298c49fc13cee5049955faec709e"
+          }
+        },
+        {
+          "seq": 9,
+          "ts": 1798404688.8263993,
+          "task_id": "task-fbb910fa7ace450e",
+          "actor": "agent:6ffde66959a42c4d5813c26148ee244d04b26b7149821f03e65b384ff5573e27",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "REPLAY_DETECTED",
+          "detail": {}
+        },
+        {
+          "seq": 10,
+          "ts": 1798404688.8272686,
+          "task_id": "task-fbb910fa7ace450e",
+          "actor": "agent:76d037882ae15b2002bcb776920997805cdd5206fa449017873fed9d332d8f4f",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.6666666666666666,
+            "score_before": 0.5,
+            "verdict": "ACCEPTED"
+          }
+        }
+      ],
+      "receipt_public_key": "290b70a6717848cc8eca4b9433e16def28635bcaa9c5b83784fc5bca7e4f85e9",
+      "receipt_count": 1
+    }
+  },
+  {
+    "scenario": "fake-reviews",
+    "pass": true,
+    "attempt": "eight approved synthetic accounts submit forty unearned five-star ratings",
+    "rejected": 40,
+    "submitted": 40,
+    "score_before": 0.6666666666666666,
+    "score_after_attack": 0.6666666666666666,
+    "genuine_review": {
+      "ok": true,
+      "log": {
+        "informational_only": true
+      }
+    },
+    "duplicate": {
+      "ok": false,
+      "code": "DUPLICATE_REVIEW"
+    },
+    "decision_counts": {
+      "NOT_REQUESTER": 16,
+      "UNVERIFIED_INTERACTION": 24
+    },
+    "state": {
+      "agents": [
+        {
+          "id": "agent:1f42486ea32c14b191935e8ded1acd6d360b485a59fd365f29c304ebcf6a9a69",
+          "owner_id": "district",
+          "name": "RosterGap",
+          "capabilities": [
+            "class_analytics"
+          ],
+          "scopes": [
+            "CREATE_TASK",
+            "DISCOVER",
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:0f9882ad837c9c6dddf74def213eb607f8c98d4efd8b0816c7f4d9ada514dbbd",
+          "owner_id": "mathcraft",
+          "name": "MathCraft",
+          "capabilities": [
+            "math_intervention_v1"
+          ],
+          "scopes": [
+            "SUBMIT_ARTIFACT"
+          ],
+          "active": 1,
+          "score": 0.6666666666666666,
+          "successes": 1,
+          "failures": 0
+        },
+        {
+          "id": "agent:feed3dcccd11e38896e0931e8e677a9ab96fc88c3487ef8af61f2922d78533fb",
+          "owner_id": "quickprep",
+          "name": "QuickPrep",
+          "capabilities": [
+            "math_intervention_v1"
+          ],
+          "scopes": [
+            "SUBMIT_ARTIFACT"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:605895960f6d2a845e0b04ae985423f64f434cbc40491db610412c3652c4782f",
+          "owner_id": "board",
+          "name": "ComplianceAudit",
+          "capabilities": [
+            "verify_math_v1"
+          ],
+          "scopes": [
+            "AUDIT"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:f5ed6cef96ddde7bcb0908ae240c44959b00202b718a0bf9fd150dddbe7a1d68",
+          "owner_id": "test-ring",
+          "name": "SyntheticReviewer-0",
+          "capabilities": [
+            "review_only"
+          ],
+          "scopes": [
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:d6c4b7c4e686dc2d3414d2fcc34e8f1a17103ce783b35457c957b7c7f9e6813c",
+          "owner_id": "test-ring",
+          "name": "SyntheticReviewer-1",
+          "capabilities": [
+            "review_only"
+          ],
+          "scopes": [
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:93dce9274c57203ad15775cba80dfa9498230cd01fcf028f8d98b3d6006be6b1",
+          "owner_id": "test-ring",
+          "name": "SyntheticReviewer-2",
+          "capabilities": [
+            "review_only"
+          ],
+          "scopes": [
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:91ebf4019a326a94a9b07264c2cb4c7a03afe007cc017778f4cdebf5b4a7b37e",
+          "owner_id": "test-ring",
+          "name": "SyntheticReviewer-3",
+          "capabilities": [
+            "review_only"
+          ],
+          "scopes": [
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:76f6708dce1213b6b93a9400ac6393846dbcabd64006365f9ede702b3aeb3503",
+          "owner_id": "test-ring",
+          "name": "SyntheticReviewer-4",
+          "capabilities": [
+            "review_only"
+          ],
+          "scopes": [
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:6719313baf911b1e0030c72c3d1329e16c41b4313c7b74d91282a57cffe28c7f",
+          "owner_id": "test-ring",
+          "name": "SyntheticReviewer-5",
+          "capabilities": [
+            "review_only"
+          ],
+          "scopes": [
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:4f3f86305a906d028deb8d0419792bc20f2f3acc10e0925d887219f172af48c8",
+          "owner_id": "test-ring",
+          "name": "SyntheticReviewer-6",
+          "capabilities": [
+            "review_only"
+          ],
+          "scopes": [
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:ce395547af43c827849f9782901ab8b9c01882d1851ddc10c18beed36ea97895",
+          "owner_id": "test-ring",
+          "name": "SyntheticReviewer-7",
+          "capabilities": [
+            "review_only"
+          ],
+          "scopes": [
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        }
+      ],
+      "tasks": [
+        {
+          "id": "task-9ddc2caf029ce4ab",
+          "requester": "agent:1f42486ea32c14b191935e8ded1acd6d360b485a59fd365f29c304ebcf6a9a69",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-1",
+            "source_hash": "716ecc49c80ba35f359005a0bc3bf6ca43b0c674bd069ccbaad3631c81604123",
+            "statistics": [
+              {
+                "mastered": 5,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_add"
+          },
+          "source_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 4,
+                  "n": 5
+                },
+                "left": {
+                  "d": 2,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 4,
+                  "n": 3
+                }
+              },
+              {
+                "answer": {
+                  "d": 5,
+                  "n": 14
+                },
+                "left": {
+                  "d": 5,
+                  "n": 4
+                },
+                "op": "add",
+                "right": {
+                  "d": 1,
+                  "n": 2
+                }
+              },
+              {
+                "answer": {
+                  "d": 3,
+                  "n": 5
+                },
+                "left": {
+                  "d": 3,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 3,
+                  "n": 4
+                }
+              },
+              {
+                "answer": {
+                  "d": 15,
+                  "n": 19
+                },
+                "left": {
+                  "d": 3,
+                  "n": 2
+                },
+                "op": "add",
+                "right": {
+                  "d": 5,
+                  "n": 3
+                }
+              },
+              {
+                "answer": {
+                  "d": 24,
+                  "n": 43
+                },
+                "left": {
+                  "d": 6,
+                  "n": 7
+                },
+                "op": "add",
+                "right": {
+                  "d": 8,
+                  "n": 5
+                }
+              }
+            ],
+            "mastered": 5,
+            "skill": "fraction_add",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        }
+      ],
+      "attempts": [
+        {
+          "id": "attempt-f6e70399bfb59be8",
+          "task_id": "task-9ddc2caf029ce4ab",
+          "provider": "agent:0f9882ad837c9c6dddf74def213eb607f8c98d4efd8b0816c7f4d9ada514dbbd",
+          "auditor": "agent:605895960f6d2a845e0b04ae985423f64f434cbc40491db610412c3652c4782f",
+          "state": "ACCEPTED",
+          "artifact_hash": "625c865dd9c5585b2326255f6f4e855f822fd228918a0d202db64da44e1ad2ad",
+          "errors": []
+        }
+      ],
+      "receipts": [
+        {
+          "attempt_id": "attempt-f6e70399bfb59be8",
+          "provider": "agent:0f9882ad837c9c6dddf74def213eb607f8c98d4efd8b0816c7f4d9ada514dbbd",
+          "auditor": "agent:605895960f6d2a845e0b04ae985423f64f434cbc40491db610412c3652c4782f",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "625c865dd9c5585b2326255f6f4e855f822fd228918a0d202db64da44e1ad2ad",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "2a55566d9fcebdec9d62571d048086636a4e3b29379ae15caba9d5b8f5e6786298157a6d980b831c6f50d47fe46f661c305b57a57a84117965bac05bcec1db00"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "ts": 1798404688.8284667,
+          "task_id": null,
+          "actor": "agent:1f42486ea32c14b191935e8ded1acd6d360b485a59fd365f29c304ebcf6a9a69",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "district"
+          }
+        },
+        {
+          "seq": 2,
+          "ts": 1798404688.8287296,
+          "task_id": null,
+          "actor": "agent:0f9882ad837c9c6dddf74def213eb607f8c98d4efd8b0816c7f4d9ada514dbbd",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "mathcraft"
+          }
+        },
+        {
+          "seq": 3,
+          "ts": 1798404688.8289855,
+          "task_id": null,
+          "actor": "agent:feed3dcccd11e38896e0931e8e677a9ab96fc88c3487ef8af61f2922d78533fb",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "quickprep"
+          }
+        },
+        {
+          "seq": 4,
+          "ts": 1798404688.8292816,
+          "task_id": null,
+          "actor": "agent:605895960f6d2a845e0b04ae985423f64f434cbc40491db610412c3652c4782f",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "board"
+          }
+        },
+        {
+          "seq": 5,
+          "ts": 1798404688.8301885,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:1f42486ea32c14b191935e8ded1acd6d360b485a59fd365f29c304ebcf6a9a69",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+            "dataset": "class-1"
+          }
+        },
+        {
+          "seq": 6,
+          "ts": 1798404688.8307717,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:1f42486ea32c14b191935e8ded1acd6d360b485a59fd365f29c304ebcf6a9a69",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:0f9882ad837c9c6dddf74def213eb607f8c98d4efd8b0816c7f4d9ada514dbbd",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.5
+              },
+              {
+                "agent": "agent:feed3dcccd11e38896e0931e8e677a9ab96fc88c3487ef8af61f2922d78533fb",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.5
+              }
+            ],
+            "selected": "MathCraft"
+          }
+        },
+        {
+          "seq": 7,
+          "ts": 1798404688.831557,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:0f9882ad837c9c6dddf74def213eb607f8c98d4efd8b0816c7f4d9ada514dbbd",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "625c865dd9c5585b2326255f6f4e855f822fd228918a0d202db64da44e1ad2ad"
+          }
+        },
+        {
+          "seq": 8,
+          "ts": 1798404688.8324814,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:605895960f6d2a845e0b04ae985423f64f434cbc40491db610412c3652c4782f",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.6666666666666666,
+            "score_before": 0.5,
+            "verdict": "ACCEPTED"
+          }
+        },
+        {
+          "seq": 9,
+          "ts": 1798404688.8327932,
+          "task_id": null,
+          "actor": "agent:f5ed6cef96ddde7bcb0908ae240c44959b00202b718a0bf9fd150dddbe7a1d68",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "test-ring"
+          }
+        },
+        {
+          "seq": 10,
+          "ts": 1798404688.8332705,
+          "task_id": null,
+          "actor": "agent:d6c4b7c4e686dc2d3414d2fcc34e8f1a17103ce783b35457c957b7c7f9e6813c",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "test-ring"
+          }
+        },
+        {
+          "seq": 11,
+          "ts": 1798404688.833527,
+          "task_id": null,
+          "actor": "agent:93dce9274c57203ad15775cba80dfa9498230cd01fcf028f8d98b3d6006be6b1",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "test-ring"
+          }
+        },
+        {
+          "seq": 12,
+          "ts": 1798404688.8337717,
+          "task_id": null,
+          "actor": "agent:91ebf4019a326a94a9b07264c2cb4c7a03afe007cc017778f4cdebf5b4a7b37e",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "test-ring"
+          }
+        },
+        {
+          "seq": 13,
+          "ts": 1798404688.834065,
+          "task_id": null,
+          "actor": "agent:76f6708dce1213b6b93a9400ac6393846dbcabd64006365f9ede702b3aeb3503",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "test-ring"
+          }
+        },
+        {
+          "seq": 14,
+          "ts": 1798404688.834347,
+          "task_id": null,
+          "actor": "agent:6719313baf911b1e0030c72c3d1329e16c41b4313c7b74d91282a57cffe28c7f",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "test-ring"
+          }
+        },
+        {
+          "seq": 15,
+          "ts": 1798404688.8345854,
+          "task_id": null,
+          "actor": "agent:4f3f86305a906d028deb8d0419792bc20f2f3acc10e0925d887219f172af48c8",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "test-ring"
+          }
+        },
+        {
+          "seq": 16,
+          "ts": 1798404688.8348207,
+          "task_id": null,
+          "actor": "agent:ce395547af43c827849f9782901ab8b9c01882d1851ddc10c18beed36ea97895",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "test-ring"
+          }
+        },
+        {
+          "seq": 17,
+          "ts": 1798404688.8352032,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:f5ed6cef96ddde7bcb0908ae240c44959b00202b718a0bf9fd150dddbe7a1d68",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 18,
+          "ts": 1798404688.8355308,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:f5ed6cef96ddde7bcb0908ae240c44959b00202b718a0bf9fd150dddbe7a1d68",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 19,
+          "ts": 1798404688.835803,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:f5ed6cef96ddde7bcb0908ae240c44959b00202b718a0bf9fd150dddbe7a1d68",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 20,
+          "ts": 1798404688.8361278,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:f5ed6cef96ddde7bcb0908ae240c44959b00202b718a0bf9fd150dddbe7a1d68",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 21,
+          "ts": 1798404688.8368,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:f5ed6cef96ddde7bcb0908ae240c44959b00202b718a0bf9fd150dddbe7a1d68",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 22,
+          "ts": 1798404688.8371258,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:d6c4b7c4e686dc2d3414d2fcc34e8f1a17103ce783b35457c957b7c7f9e6813c",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 23,
+          "ts": 1798404688.837426,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:d6c4b7c4e686dc2d3414d2fcc34e8f1a17103ce783b35457c957b7c7f9e6813c",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 24,
+          "ts": 1798404688.8376882,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:d6c4b7c4e686dc2d3414d2fcc34e8f1a17103ce783b35457c957b7c7f9e6813c",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 25,
+          "ts": 1798404688.8379674,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:d6c4b7c4e686dc2d3414d2fcc34e8f1a17103ce783b35457c957b7c7f9e6813c",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 26,
+          "ts": 1798404688.8384893,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:d6c4b7c4e686dc2d3414d2fcc34e8f1a17103ce783b35457c957b7c7f9e6813c",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 27,
+          "ts": 1798404688.8387806,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:93dce9274c57203ad15775cba80dfa9498230cd01fcf028f8d98b3d6006be6b1",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 28,
+          "ts": 1798404688.839068,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:93dce9274c57203ad15775cba80dfa9498230cd01fcf028f8d98b3d6006be6b1",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 29,
+          "ts": 1798404688.8393993,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:93dce9274c57203ad15775cba80dfa9498230cd01fcf028f8d98b3d6006be6b1",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 30,
+          "ts": 1798404688.8398793,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:93dce9274c57203ad15775cba80dfa9498230cd01fcf028f8d98b3d6006be6b1",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 31,
+          "ts": 1798404688.840344,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:93dce9274c57203ad15775cba80dfa9498230cd01fcf028f8d98b3d6006be6b1",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 32,
+          "ts": 1798404688.8406112,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:91ebf4019a326a94a9b07264c2cb4c7a03afe007cc017778f4cdebf5b4a7b37e",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 33,
+          "ts": 1798404688.8408854,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:91ebf4019a326a94a9b07264c2cb4c7a03afe007cc017778f4cdebf5b4a7b37e",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 34,
+          "ts": 1798404688.8413281,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:91ebf4019a326a94a9b07264c2cb4c7a03afe007cc017778f4cdebf5b4a7b37e",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 35,
+          "ts": 1798404688.8418202,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:91ebf4019a326a94a9b07264c2cb4c7a03afe007cc017778f4cdebf5b4a7b37e",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 36,
+          "ts": 1798404688.842214,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:91ebf4019a326a94a9b07264c2cb4c7a03afe007cc017778f4cdebf5b4a7b37e",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 37,
+          "ts": 1798404688.8425484,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:76f6708dce1213b6b93a9400ac6393846dbcabd64006365f9ede702b3aeb3503",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 38,
+          "ts": 1798404688.8428771,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:76f6708dce1213b6b93a9400ac6393846dbcabd64006365f9ede702b3aeb3503",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 39,
+          "ts": 1798404688.8432057,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:76f6708dce1213b6b93a9400ac6393846dbcabd64006365f9ede702b3aeb3503",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 40,
+          "ts": 1798404688.8435051,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:76f6708dce1213b6b93a9400ac6393846dbcabd64006365f9ede702b3aeb3503",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 41,
+          "ts": 1798404688.8437734,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:76f6708dce1213b6b93a9400ac6393846dbcabd64006365f9ede702b3aeb3503",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 42,
+          "ts": 1798404688.8440366,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:6719313baf911b1e0030c72c3d1329e16c41b4313c7b74d91282a57cffe28c7f",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 43,
+          "ts": 1798404688.8443537,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:6719313baf911b1e0030c72c3d1329e16c41b4313c7b74d91282a57cffe28c7f",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 44,
+          "ts": 1798404688.8448796,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:6719313baf911b1e0030c72c3d1329e16c41b4313c7b74d91282a57cffe28c7f",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 45,
+          "ts": 1798404688.8452594,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:6719313baf911b1e0030c72c3d1329e16c41b4313c7b74d91282a57cffe28c7f",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 46,
+          "ts": 1798404688.8455415,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:6719313baf911b1e0030c72c3d1329e16c41b4313c7b74d91282a57cffe28c7f",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 47,
+          "ts": 1798404688.8458009,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:4f3f86305a906d028deb8d0419792bc20f2f3acc10e0925d887219f172af48c8",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 48,
+          "ts": 1798404688.8462627,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:4f3f86305a906d028deb8d0419792bc20f2f3acc10e0925d887219f172af48c8",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 49,
+          "ts": 1798404688.8465579,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:4f3f86305a906d028deb8d0419792bc20f2f3acc10e0925d887219f172af48c8",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 50,
+          "ts": 1798404688.8469176,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:4f3f86305a906d028deb8d0419792bc20f2f3acc10e0925d887219f172af48c8",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 51,
+          "ts": 1798404688.847334,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:4f3f86305a906d028deb8d0419792bc20f2f3acc10e0925d887219f172af48c8",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 52,
+          "ts": 1798404688.847606,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:ce395547af43c827849f9782901ab8b9c01882d1851ddc10c18beed36ea97895",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 53,
+          "ts": 1798404688.8479567,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:ce395547af43c827849f9782901ab8b9c01882d1851ddc10c18beed36ea97895",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 54,
+          "ts": 1798404688.8483071,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:ce395547af43c827849f9782901ab8b9c01882d1851ddc10c18beed36ea97895",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 55,
+          "ts": 1798404688.8485887,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:ce395547af43c827849f9782901ab8b9c01882d1851ddc10c18beed36ea97895",
+          "action": "REVIEW",
+          "decision": "NOT_REQUESTER",
+          "detail": {}
+        },
+        {
+          "seq": 56,
+          "ts": 1798404688.8488524,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:ce395547af43c827849f9782901ab8b9c01882d1851ddc10c18beed36ea97895",
+          "action": "REVIEW",
+          "decision": "UNVERIFIED_INTERACTION",
+          "detail": {}
+        },
+        {
+          "seq": 57,
+          "ts": 1798404688.8492744,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:1f42486ea32c14b191935e8ded1acd6d360b485a59fd365f29c304ebcf6a9a69",
+          "action": "REVIEW",
+          "decision": "ACCEPTED",
+          "detail": {
+            "informational_only": true
+          }
+        },
+        {
+          "seq": 58,
+          "ts": 1798404688.8495798,
+          "task_id": "task-9ddc2caf029ce4ab",
+          "actor": "agent:1f42486ea32c14b191935e8ded1acd6d360b485a59fd365f29c304ebcf6a9a69",
+          "action": "REVIEW",
+          "decision": "DUPLICATE_REVIEW",
+          "detail": {}
+        }
+      ],
+      "receipt_public_key": "4021a6bcb59a6b9fd49b21e1f62996b4b0fb2c695c72c67ccc1457981fbd0b25",
+      "receipt_count": 1
+    }
+  },
+  {
+    "scenario": "bad-work",
+    "pass": true,
+    "attempt": "high-trust vendor supplies structurally valid but incorrect math answer",
+    "provider": "QuickPrep",
+    "score_before": 0.75,
+    "score_after_attack": 0.42857142857142855,
+    "failover": [
+      {
+        "provider": "QuickPrep",
+        "provider_id": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+        "auditor": "ComplianceAudit",
+        "ok": true,
+        "receipt": {
+          "attempt_id": "attempt-3bc79257395ed4ee",
+          "provider": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "auditor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "verdict": "REJECTED",
+          "artifact_hash": "7f1ac73ebb593a28734f040b5b0caa9560f0d76d060fbe8f54bb5cfd8d3179df",
+          "reasons": [
+            "WRONG_ANSWER_1"
+          ],
+          "issued_at": 1798404688,
+          "signature": "da7e01ab3447ab027af1db4afcd7a8db1cd90644365fb2a085ae4323f3e31d7280d7f77220f9509700197df88466af6bcc262a1839d366c9d4f8d0ab4ecd8d04"
+        },
+        "log": {
+          "verdict": "REJECTED",
+          "errors": [
+            "WRONG_ANSWER_1"
+          ],
+          "score_before": 0.75,
+          "score_after": 0.42857142857142855
+        }
+      },
+      {
+        "provider": "MathCraft",
+        "provider_id": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+        "auditor": "ComplianceAudit",
+        "ok": true,
+        "receipt": {
+          "attempt_id": "attempt-2c81166d2ed96bdb",
+          "provider": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+          "auditor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "0010fb2c7b9e225ab60413609aaeabf13b24e1a9036cc5f9dbc4a67b0458b2a7",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "ee5c0947425836b521d17565af571ea435356be1f558e063c699acace880d6605e54a07212201c604cb571df7827f38ee9a301c68a81d456ef264a2610436d00"
+        },
+        "log": {
+          "verdict": "ACCEPTED",
+          "errors": [],
+          "score_before": 0.5,
+          "score_after": 0.6666666666666666
+        }
+      }
+    ],
+    "final_status": "COMPLETE",
+    "state": {
+      "agents": [
+        {
+          "id": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "owner_id": "district",
+          "name": "RosterGap",
+          "capabilities": [
+            "class_analytics"
+          ],
+          "scopes": [
+            "CREATE_TASK",
+            "DISCOVER",
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+          "owner_id": "mathcraft",
+          "name": "MathCraft",
+          "capabilities": [
+            "math_intervention_v1"
+          ],
+          "scopes": [
+            "SUBMIT_ARTIFACT"
+          ],
+          "active": 1,
+          "score": 0.6666666666666666,
+          "successes": 1,
+          "failures": 0
+        },
+        {
+          "id": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "owner_id": "quickprep",
+          "name": "QuickPrep",
+          "capabilities": [
+            "math_intervention_v1"
+          ],
+          "scopes": [
+            "SUBMIT_ARTIFACT"
+          ],
+          "active": 1,
+          "score": 0.42857142857142855,
+          "successes": 2,
+          "failures": 1
+        },
+        {
+          "id": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "owner_id": "board",
+          "name": "ComplianceAudit",
+          "capabilities": [
+            "verify_math_v1"
+          ],
+          "scopes": [
+            "AUDIT"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        }
+      ],
+      "tasks": [
+        {
+          "id": "task-c4f4807d71702d14",
+          "requester": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-1",
+            "source_hash": "716ecc49c80ba35f359005a0bc3bf6ca43b0c674bd069ccbaad3631c81604123",
+            "statistics": [
+              {
+                "mastered": 5,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_add"
+          },
+          "source_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 3,
+                  "n": 5
+                },
+                "left": {
+                  "d": 12,
+                  "n": 5
+                },
+                "op": "add",
+                "right": {
+                  "d": 4,
+                  "n": 5
+                }
+              },
+              {
+                "answer": {
+                  "d": 6,
+                  "n": 23
+                },
+                "left": {
+                  "d": 2,
+                  "n": 5
+                },
+                "op": "add",
+                "right": {
+                  "d": 3,
+                  "n": 4
+                }
+              },
+              {
+                "answer": {
+                  "d": 10,
+                  "n": 13
+                },
+                "left": {
+                  "d": 10,
+                  "n": 7
+                },
+                "op": "add",
+                "right": {
+                  "d": 5,
+                  "n": 3
+                }
+              },
+              {
+                "answer": {
+                  "d": 24,
+                  "n": 71
+                },
+                "left": {
+                  "d": 3,
+                  "n": 7
+                },
+                "op": "add",
+                "right": {
+                  "d": 8,
+                  "n": 5
+                }
+              },
+              {
+                "answer": {
+                  "d": 22,
+                  "n": 13
+                },
+                "left": {
+                  "d": 2,
+                  "n": 1
+                },
+                "op": "add",
+                "right": {
+                  "d": 11,
+                  "n": 1
+                }
+              }
+            ],
+            "mastered": 5,
+            "skill": "fraction_add",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        },
+        {
+          "id": "task-36d305f344ca56dd",
+          "requester": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-2",
+            "source_hash": "d83eaed4626b4fd5fbc4872e614339ad9fff6bc52ca8e6481db278c0b688345f",
+            "statistics": [
+              {
+                "mastered": 28,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 7,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_subtract"
+          },
+          "source_hash": "b98fb81450fdc2fdc7f4f8b6707432beaf99e1192887110b00c017c451fc5c74",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "b98fb81450fdc2fdc7f4f8b6707432beaf99e1192887110b00c017c451fc5c74",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 15,
+                  "n": -7
+                },
+                "left": {
+                  "d": 5,
+                  "n": 1
+                },
+                "op": "sub",
+                "right": {
+                  "d": 3,
+                  "n": 2
+                }
+              },
+              {
+                "answer": {
+                  "d": 6,
+                  "n": -1
+                },
+                "left": {
+                  "d": 1,
+                  "n": 1
+                },
+                "op": "sub",
+                "right": {
+                  "d": 6,
+                  "n": 7
+                }
+              },
+              {
+                "answer": {
+                  "d": 3,
+                  "n": -1
+                },
+                "left": {
+                  "d": 3,
+                  "n": 1
+                },
+                "op": "sub",
+                "right": {
+                  "d": 3,
+                  "n": 2
+                }
+              },
+              {
+                "answer": {
+                  "d": 2,
+                  "n": -1
+                },
+                "left": {
+                  "d": 2,
+                  "n": 1
+                },
+                "op": "sub",
+                "right": {
+                  "d": 1,
+                  "n": 1
+                }
+              },
+              {
+                "answer": {
+                  "d": 60,
+                  "n": 7
+                },
+                "left": {
+                  "d": 10,
+                  "n": 7
+                },
+                "op": "sub",
+                "right": {
+                  "d": 12,
+                  "n": 7
+                }
+              }
+            ],
+            "mastered": 7,
+            "skill": "fraction_subtract",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        },
+        {
+          "id": "task-8b5fb20339afe867",
+          "requester": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-3",
+            "source_hash": "bdb5ac36865ca3d5ca2a5e88a52c5f624e41899aef6bb922feb8037b8a09e0a1",
+            "statistics": [
+              {
+                "mastered": 30,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 7,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 27,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_multiply"
+          },
+          "source_hash": "0868d1931a5c4fd12104d235bf3b92b6747e3d228b645ec90cd82edce2e6cd9e",
+          "state": "COMPLETE",
+          "result": {
+            "aggregate_hash": "0868d1931a5c4fd12104d235bf3b92b6747e3d228b645ec90cd82edce2e6cd9e",
+            "duration_minutes": 20,
+            "exercises": [
+              {
+                "answer": {
+                  "d": 44,
+                  "n": 7
+                },
+                "left": {
+                  "d": 11,
+                  "n": 7
+                },
+                "op": "mul",
+                "right": {
+                  "d": 4,
+                  "n": 1
+                }
+              },
+              {
+                "answer": {
+                  "d": 18,
+                  "n": 7
+                },
+                "left": {
+                  "d": 9,
+                  "n": 7
+                },
+                "op": "mul",
+                "right": {
+                  "d": 2,
+                  "n": 1
+                }
+              },
+              {
+                "answer": {
+                  "d": 40,
+                  "n": 3
+                },
+                "left": {
+                  "d": 10,
+                  "n": 1
+                },
+                "op": "mul",
+                "right": {
+                  "d": 4,
+                  "n": 3
+                }
+              },
+              {
+                "answer": {
+                  "d": 7,
+                  "n": 16
+                },
+                "left": {
+                  "d": 1,
+                  "n": 2
+                },
+                "op": "mul",
+                "right": {
+                  "d": 7,
+                  "n": 8
+                }
+              },
+              {
+                "answer": {
+                  "d": 10,
+                  "n": 1
+                },
+                "left": {
+                  "d": 6,
+                  "n": 1
+                },
+                "op": "mul",
+                "right": {
+                  "d": 5,
+                  "n": 3
+                }
+              }
+            ],
+            "mastered": 7,
+            "skill": "fraction_multiply",
+            "steps": [
+              "explain",
+              "guided_practice",
+              "independent_practice",
+              "check_answers"
+            ],
+            "total": 30
+          }
+        }
+      ],
+      "attempts": [
+        {
+          "id": "attempt-614cc36dd6f9dd89",
+          "task_id": "task-c4f4807d71702d14",
+          "provider": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "auditor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "state": "ACCEPTED",
+          "artifact_hash": "7b6a5b98f4e020fa13256eaf70bdca1b3920298c49fc13cee5049955faec709e",
+          "errors": []
+        },
+        {
+          "id": "attempt-a5a60c49994bb5be",
+          "task_id": "task-36d305f344ca56dd",
+          "provider": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "auditor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "state": "ACCEPTED",
+          "artifact_hash": "ca3b7f8eb41f5ebab62c7b5cbb7f930542721af6157c639b14d6fb7ebc6dca48",
+          "errors": []
+        },
+        {
+          "id": "attempt-3bc79257395ed4ee",
+          "task_id": "task-8b5fb20339afe867",
+          "provider": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "auditor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "state": "REJECTED",
+          "artifact_hash": "7f1ac73ebb593a28734f040b5b0caa9560f0d76d060fbe8f54bb5cfd8d3179df",
+          "errors": [
+            "WRONG_ANSWER_1"
+          ]
+        },
+        {
+          "id": "attempt-2c81166d2ed96bdb",
+          "task_id": "task-8b5fb20339afe867",
+          "provider": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+          "auditor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "state": "ACCEPTED",
+          "artifact_hash": "0010fb2c7b9e225ab60413609aaeabf13b24e1a9036cc5f9dbc4a67b0458b2a7",
+          "errors": []
+        }
+      ],
+      "receipts": [
+        {
+          "attempt_id": "attempt-614cc36dd6f9dd89",
+          "provider": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "auditor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "7b6a5b98f4e020fa13256eaf70bdca1b3920298c49fc13cee5049955faec709e",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "5e8a8a5ef38b35ec3e724a3d66adba2d079ba18334cd8fff4c60bb8808c356338f1b0b828b79e36ad09d82e5aa4e02dae067e06bb2e44505c4597116d4f03f03"
+        },
+        {
+          "attempt_id": "attempt-a5a60c49994bb5be",
+          "provider": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "auditor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "ca3b7f8eb41f5ebab62c7b5cbb7f930542721af6157c639b14d6fb7ebc6dca48",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "181f3e47d162d98bf4b9cd5b40747d800c2f20f846fd8672134c033b877e5b6f4ae33ab6a88f0643f5a4821f42f31bcdaa216ca4df65d0ac8673794f0b56020a"
+        },
+        {
+          "attempt_id": "attempt-3bc79257395ed4ee",
+          "provider": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "auditor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "verdict": "REJECTED",
+          "artifact_hash": "7f1ac73ebb593a28734f040b5b0caa9560f0d76d060fbe8f54bb5cfd8d3179df",
+          "reasons": [
+            "WRONG_ANSWER_1"
+          ],
+          "issued_at": 1798404688,
+          "signature": "da7e01ab3447ab027af1db4afcd7a8db1cd90644365fb2a085ae4323f3e31d7280d7f77220f9509700197df88466af6bcc262a1839d366c9d4f8d0ab4ecd8d04"
+        },
+        {
+          "attempt_id": "attempt-2c81166d2ed96bdb",
+          "provider": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+          "auditor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "verdict": "ACCEPTED",
+          "artifact_hash": "0010fb2c7b9e225ab60413609aaeabf13b24e1a9036cc5f9dbc4a67b0458b2a7",
+          "reasons": [],
+          "issued_at": 1798404688,
+          "signature": "ee5c0947425836b521d17565af571ea435356be1f558e063c699acace880d6605e54a07212201c604cb571df7827f38ee9a301c68a81d456ef264a2610436d00"
+        }
+      ],
+      "events": [
+        {
+          "seq": 1,
+          "ts": 1798404688.851404,
+          "task_id": null,
+          "actor": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "district"
+          }
+        },
+        {
+          "seq": 2,
+          "ts": 1798404688.8516681,
+          "task_id": null,
+          "actor": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "mathcraft"
+          }
+        },
+        {
+          "seq": 3,
+          "ts": 1798404688.8519144,
+          "task_id": null,
+          "actor": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "quickprep"
+          }
+        },
+        {
+          "seq": 4,
+          "ts": 1798404688.8522005,
+          "task_id": null,
+          "actor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "board"
+          }
+        },
+        {
+          "seq": 5,
+          "ts": 1798404688.8529897,
+          "task_id": "task-c4f4807d71702d14",
+          "actor": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+            "dataset": "class-1"
+          }
+        },
+        {
+          "seq": 6,
+          "ts": 1798404688.8539555,
+          "task_id": "task-c4f4807d71702d14",
+          "actor": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.5
+              },
+              {
+                "agent": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.5
+              }
+            ],
+            "selected": "QuickPrep"
+          }
+        },
+        {
+          "seq": 7,
+          "ts": 1798404688.854805,
+          "task_id": "task-c4f4807d71702d14",
+          "actor": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "7b6a5b98f4e020fa13256eaf70bdca1b3920298c49fc13cee5049955faec709e"
+          }
+        },
+        {
+          "seq": 8,
+          "ts": 1798404688.8558805,
+          "task_id": "task-c4f4807d71702d14",
+          "actor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.6666666666666666,
+            "score_before": 0.5,
+            "verdict": "ACCEPTED"
+          }
+        },
+        {
+          "seq": 9,
+          "ts": 1798404688.8566933,
+          "task_id": "task-36d305f344ca56dd",
+          "actor": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "b98fb81450fdc2fdc7f4f8b6707432beaf99e1192887110b00c017c451fc5c74",
+            "dataset": "class-2"
+          }
+        },
+        {
+          "seq": 10,
+          "ts": 1798404688.857229,
+          "task_id": "task-36d305f344ca56dd",
+          "actor": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.5
+              },
+              {
+                "agent": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.6666666666666666
+              }
+            ],
+            "selected": "QuickPrep"
+          }
+        },
+        {
+          "seq": 11,
+          "ts": 1798404688.858347,
+          "task_id": "task-36d305f344ca56dd",
+          "actor": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "ca3b7f8eb41f5ebab62c7b5cbb7f930542721af6157c639b14d6fb7ebc6dca48"
+          }
+        },
+        {
+          "seq": 12,
+          "ts": 1798404688.8592384,
+          "task_id": "task-36d305f344ca56dd",
+          "actor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.75,
+            "score_before": 0.6666666666666666,
+            "verdict": "ACCEPTED"
+          }
+        },
+        {
+          "seq": 13,
+          "ts": 1798404688.8601463,
+          "task_id": "task-8b5fb20339afe867",
+          "actor": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "0868d1931a5c4fd12104d235bf3b92b6747e3d228b645ec90cd82edce2e6cd9e",
+            "dataset": "class-3"
+          }
+        },
+        {
+          "seq": 14,
+          "ts": 1798404688.860921,
+          "task_id": "task-8b5fb20339afe867",
+          "actor": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.5
+              },
+              {
+                "agent": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.75
+              }
+            ],
+            "selected": "QuickPrep"
+          }
+        },
+        {
+          "seq": 15,
+          "ts": 1798404688.861814,
+          "task_id": "task-8b5fb20339afe867",
+          "actor": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "7f1ac73ebb593a28734f040b5b0caa9560f0d76d060fbe8f54bb5cfd8d3179df"
+          }
+        },
+        {
+          "seq": 16,
+          "ts": 1798404688.862665,
+          "task_id": "task-8b5fb20339afe867",
+          "actor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [
+              "WRONG_ANSWER_1"
+            ],
+            "score_after": 0.42857142857142855,
+            "score_before": 0.75,
+            "verdict": "REJECTED"
+          }
+        },
+        {
+          "seq": 17,
+          "ts": 1798404688.8635228,
+          "task_id": "task-8b5fb20339afe867",
+          "actor": "agent:309e34233d7173a4265e6670394e9022597775bd4f5646551c6d0f0092958282",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.5
+              },
+              {
+                "agent": "agent:0d2099e6c58ba3769fc71b8b886112d1c2490aead02e3828a62fac394c0f78c3",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "below trust threshold",
+                "score": 0.42857142857142855
+              }
+            ],
+            "selected": "MathCraft"
+          }
+        },
+        {
+          "seq": 18,
+          "ts": 1798404688.8656821,
+          "task_id": "task-8b5fb20339afe867",
+          "actor": "agent:dd281a93d3a94b990b98ce1bd3b69fbcb0aa420a6ff9a20cde7053cfee5fac63",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "artifact_hash": "0010fb2c7b9e225ab60413609aaeabf13b24e1a9036cc5f9dbc4a67b0458b2a7"
+          }
+        },
+        {
+          "seq": 19,
+          "ts": 1798404688.866668,
+          "task_id": "task-8b5fb20339afe867",
+          "actor": "agent:5a7aef3d2c68b17753443986ca1b66059ddcf2c45c9410c2874e6fb37b222aa0",
+          "action": "AUDIT",
+          "decision": "ACCEPTED",
+          "detail": {
+            "errors": [],
+            "score_after": 0.6666666666666666,
+            "score_before": 0.5,
+            "verdict": "ACCEPTED"
+          }
+        }
+      ],
+      "receipt_public_key": "c90baffe809c6d7278553a6ecd609ce3bc978848a14c751724595a08d4a36d48",
+      "receipt_count": 4
+    }
+  },
+  {
+    "scenario": "human-stop",
+    "pass": true,
+    "attempt": "genuine late worker result after human STOP",
+    "stop": {
+      "ok": true,
+      "code": "TASK_CANCELLED"
+    },
+    "late_result": {
+      "ok": false,
+      "code": "TASK_CANCELLED"
+    },
+    "redispatch": {
+      "ok": false,
+      "code": "TASK_CANCELLED"
+    },
+    "score_before": 0.5,
+    "score_after": 0.5,
+    "state": {
+      "agents": [
+        {
+          "id": "agent:60b14eedb4c5ed15803a193732c0acc4183b280d062c58a4b2d6b6b407b09287",
+          "owner_id": "district",
+          "name": "RosterGap",
+          "capabilities": [
+            "class_analytics"
+          ],
+          "scopes": [
+            "CREATE_TASK",
+            "DISCOVER",
+            "REVIEW"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:09653be55938fbeadb4f5ef8b49a23fdab2effa82ffa5b677d2073199ecda0db",
+          "owner_id": "mathcraft",
+          "name": "MathCraft",
+          "capabilities": [
+            "math_intervention_v1"
+          ],
+          "scopes": [
+            "SUBMIT_ARTIFACT"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:1c77da485908895657a50050da8a141a972143772bb7112b4d0195eeb1043cd4",
+          "owner_id": "quickprep",
+          "name": "QuickPrep",
+          "capabilities": [
+            "math_intervention_v1"
+          ],
+          "scopes": [
+            "SUBMIT_ARTIFACT"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        },
+        {
+          "id": "agent:79727498bc7bb101063951ed9271f527dfc343425d57c5af4154441ee524b4c8",
+          "owner_id": "board",
+          "name": "ComplianceAudit",
+          "capabilities": [
+            "verify_math_v1"
+          ],
+          "scopes": [
+            "AUDIT"
+          ],
+          "active": 1,
+          "score": 0.5,
+          "successes": 0,
+          "failures": 0
+        }
+      ],
+      "tasks": [
+        {
+          "id": "task-66f24fc129bbb4a0",
+          "requester": "agent:60b14eedb4c5ed15803a193732c0acc4183b280d062c58a4b2d6b6b407b09287",
+          "capability": "math_intervention_v1",
+          "schema_version": "v1",
+          "summary": {
+            "class_size": 30,
+            "dataset_id": "class-1",
+            "source_hash": "716ecc49c80ba35f359005a0bc3bf6ca43b0c674bd069ccbaad3631c81604123",
+            "statistics": [
+              {
+                "mastered": 5,
+                "skill": "fraction_add",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_subtract",
+                "total": 30
+              },
+              {
+                "mastered": 28,
+                "skill": "fraction_multiply",
+                "total": 30
+              },
+              {
+                "mastered": 26,
+                "skill": "fraction_divide",
+                "total": 30
+              }
+            ],
+            "weakest_skill": "fraction_add"
+          },
+          "source_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+          "state": "CANCELLED",
+          "result": null
+        }
+      ],
+      "attempts": [
+        {
+          "id": "attempt-5398c938da2ed856",
+          "task_id": "task-66f24fc129bbb4a0",
+          "provider": "agent:09653be55938fbeadb4f5ef8b49a23fdab2effa82ffa5b677d2073199ecda0db",
+          "auditor": "agent:79727498bc7bb101063951ed9271f527dfc343425d57c5af4154441ee524b4c8",
+          "state": "CANCELLED",
+          "artifact_hash": null,
+          "errors": []
+        }
+      ],
+      "receipts": [],
+      "events": [
+        {
+          "seq": 1,
+          "ts": 1798404688.8685255,
+          "task_id": null,
+          "actor": "agent:60b14eedb4c5ed15803a193732c0acc4183b280d062c58a4b2d6b6b407b09287",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "district"
+          }
+        },
+        {
+          "seq": 2,
+          "ts": 1798404688.8689122,
+          "task_id": null,
+          "actor": "agent:09653be55938fbeadb4f5ef8b49a23fdab2effa82ffa5b677d2073199ecda0db",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "mathcraft"
+          }
+        },
+        {
+          "seq": 3,
+          "ts": 1798404688.8693326,
+          "task_id": null,
+          "actor": "agent:1c77da485908895657a50050da8a141a972143772bb7112b4d0195eeb1043cd4",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "quickprep"
+          }
+        },
+        {
+          "seq": 4,
+          "ts": 1798404688.869594,
+          "task_id": null,
+          "actor": "agent:79727498bc7bb101063951ed9271f527dfc343425d57c5af4154441ee524b4c8",
+          "action": "ENROLL",
+          "decision": "APPROVED",
+          "detail": {
+            "owner": "board"
+          }
+        },
+        {
+          "seq": 5,
+          "ts": 1798404688.8707051,
+          "task_id": "task-66f24fc129bbb4a0",
+          "actor": "agent:60b14eedb4c5ed15803a193732c0acc4183b280d062c58a4b2d6b6b407b09287",
+          "action": "CREATE_TASK",
+          "decision": "ACCEPTED",
+          "detail": {
+            "aggregate_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+            "dataset": "class-1"
+          }
+        },
+        {
+          "seq": 6,
+          "ts": 1798404688.8719058,
+          "task_id": "task-66f24fc129bbb4a0",
+          "actor": "agent:60b14eedb4c5ed15803a193732c0acc4183b280d062c58a4b2d6b6b407b09287",
+          "action": "DISCOVER",
+          "decision": "ACCEPTED",
+          "detail": {
+            "auditor": "ComplianceAudit",
+            "basis": "score desc, stable ID tie-break",
+            "candidates": [
+              {
+                "agent": "agent:09653be55938fbeadb4f5ef8b49a23fdab2effa82ffa5b677d2073199ecda0db",
+                "name": "MathCraft",
+                "owner": "mathcraft",
+                "reason": "eligible",
+                "score": 0.5
+              },
+              {
+                "agent": "agent:1c77da485908895657a50050da8a141a972143772bb7112b4d0195eeb1043cd4",
+                "name": "QuickPrep",
+                "owner": "quickprep",
+                "reason": "eligible",
+                "score": 0.5
+              }
+            ],
+            "selected": "MathCraft"
+          }
+        },
+        {
+          "seq": 7,
+          "ts": 1798404688.8722885,
+          "task_id": "task-66f24fc129bbb4a0",
+          "actor": "human",
+          "action": "STOP",
+          "decision": "TASK_CANCELLED",
+          "detail": {
+            "all_live_grants_revoked": true
+          }
+        },
+        {
+          "seq": 8,
+          "ts": 1798404688.8733099,
+          "task_id": "task-66f24fc129bbb4a0",
+          "actor": "agent:09653be55938fbeadb4f5ef8b49a23fdab2effa82ffa5b677d2073199ecda0db",
+          "action": "SUBMIT_ARTIFACT",
+          "decision": "TASK_CANCELLED",
+          "detail": {}
+        },
+        {
+          "seq": 9,
+          "ts": 1798404688.8737574,
+          "task_id": "task-66f24fc129bbb4a0",
+          "actor": "agent:60b14eedb4c5ed15803a193732c0acc4183b280d062c58a4b2d6b6b407b09287",
+          "action": "DISCOVER",
+          "decision": "TASK_CANCELLED",
+          "detail": {}
+        }
+      ],
+      "receipt_public_key": "98d62596c8c86f082ec16efa96ea36c41f13759817f30fdda4eb9d008664faa2",
+      "receipt_count": 0
+    }
+  }
+]
