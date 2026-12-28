@@ -18,7 +18,7 @@ Hosted mode uses deterministic agents. Optional local LLM planning is not enable
 - [GET /api/health](https://veridistrict.vercel.app/api/health) reports the service status.
 - `POST /api/scenario` accepts only JSON such as `{"scenario":"normal"}`. Valid names are `normal`, `impersonation`, `fake-reviews`, `bad-work` and `human-stop`. The response contains the actual run, gateway events and signed receipts.
 
-After installing the requirements below, preview the hosted UI with `python -m flask --app app run`. To update production, sign in with the Vercel CLI, run `vercel link` from the repository root, select the existing `veridistrict` project and run `vercel deploy --prod`. The Flask function needs no external database, credentials or model service. The current deployment uses the CLI, so GitHub pushes alone do not publish updates.
+After installing the requirements below, preview the hosted UI with `python -m flask --app app run`. Vercel automatically deploys pushes to `main` from GitHub. The Flask function needs no external database, credentials or model service.
 
 </details>
 
