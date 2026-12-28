@@ -1,0 +1,16 @@
+.git
+.venv
+venv
+.aws
+.agents
+.codex
+.env*
+.vercel
+**/__pycache__
+*.pem
+*.key
+build
+dist
+tests
+docs
+evidence

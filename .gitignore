@@ -11,3 +11,5 @@ venv/
 build/
 dist/
 .DS_Store
+
+.vercel/
