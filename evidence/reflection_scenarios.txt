@@ -1,0 +1,18 @@
+PASS  normal
+      class-1: fraction_add / QuickPrep / signed receipt
+      class-2: fraction_subtract / QuickPrep / signed receipt
+      class-3: fraction_multiply / QuickPrep / signed receipt
+      class-4: fraction_divide / QuickPrep / signed receipt
+      class-5: fraction_add / QuickPrep / signed receipt
+      class-6: fraction_add / QuickPrep / signed receipt
+PASS  impersonation
+      INVALID_SIGNATURE, REPLAY_DETECTED; victim trust 0.500 -> 0.500
+PASS  fake-reviews
+      40/40 rejected; trust 0.667 -> 0.667
+PASS  bad-work
+      MathCraft trust 0.750 -> 0.429
+      MathCraft: REJECTED -> QuickPrep: ACCEPTED
+PASS  human-stop
+      late result: TASK_CANCELLED; no receipt
+
+5/5 scenario gates passed.

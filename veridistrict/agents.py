@@ -29,8 +29,17 @@ class DistrictAgent(Agent):
 
 
 class VendorAgent(Agent):
-    def produce(self, assignment, malicious=False):
+    def produce(self, assignment, malicious=False, *, planner=None):
         # This engine receives only an anonymized aggregate. No student rows.
+        if planner is not None and not malicious:
+            def active():
+                # Skip unnecessary inference after STOP. Signed submission remains authoritative.
+                store = self.gateway.store
+                with store.lock:
+                    return bool(store.one("SELECT 1 FROM attempts WHERE id=? AND state='RUNNING'",
+                                          (assignment["attempt"],)))
+
+            return planner.plan(assignment["summary"], self.owner, active=active)
         artifact = build_pack(assignment["summary"], self.owner)
         if malicious:
             # Only enabled by the explicit synthetic attack harness.
@@ -66,7 +75,7 @@ class Network:
             return request
         return self.district.discover(request["task"])
 
-    def complete(self, assignment, malicious_provider=None):
+    def complete(self, assignment, malicious_provider=None, *, planner=None):
         """Execute selected worker, assigned independent audit and bounded failover."""
         history = []
         if not assignment.get("ok") or "provider" not in assignment:
@@ -76,7 +85,9 @@ class Network:
         while assignment.get("ok") and "provider" in assignment:
             provider = self.agents[assignment["provider"]]
             auditor = self.agents[assignment["auditor"]]
-            artifact = provider.produce(assignment, malicious=provider.id == malicious_provider)
+            artifact = provider.produce(assignment, malicious=provider.id == malicious_provider,
+                                        planner=planner if malicious_provider is None else None)
+            planner = None  # Any failover uses the offline generator.
             submitted = provider.submit(assignment, artifact)
             if not submitted["ok"]:
                 if submitted["code"] == "INVALID_ARTIFACT_SCHEMA":

@@ -12,6 +12,7 @@ class Dashboard:
     def __init__(self):
         self.network = Network()
         self.pending = None
+        self.cancelled = None
         self.last = None
         self.lock = RLock()
 
@@ -20,24 +21,34 @@ class Dashboard:
             if name == "start":
                 if self.pending:
                     return {"ok": False, "code": "FINISH_OR_STOP_PENDING_TASK"}
-                self.pending = self.network.prepare(dataset)
+                assignment = self.network.prepare(dataset)
+                if "provider" not in assignment:
+                    return {"ok": False, "code": assignment["code"]}
+                self.cancelled = None
+                self.pending = assignment
                 self.last = {"action": "prepared", "assignment": self.pending}
             elif name == "continue":
                 if not self.pending:
                     return {"ok": False, "code": "NO_PENDING_TASK"}
                 self.last = self.network.complete(self.pending)
+                if self.last["status"] == "GRANT_EXPIRED":
+                    self.network.gateway.stop(self.pending["task"])
                 self.pending = None
             elif name == "stop":
                 if not self.pending:
                     return {"ok": False, "code": "NO_PENDING_TASK"}
                 # Keep assignment for an explicit late-result demonstration.
                 self.last = self.network.gateway.stop(self.pending["task"])
+                if self.last["ok"]:
+                    self.cancelled, self.pending = self.pending, None
             elif name == "late":
-                if not self.pending or "provider" not in self.pending:
+                if self.pending:
+                    return {"ok": False, "code": "STOP_REQUIRED"}
+                if not self.cancelled:
                     return {"ok": False, "code": "NO_PENDING_TASK"}
-                vendor = self.network.agents[self.pending["provider"]]
-                self.last = vendor.submit(self.pending, vendor.produce(self.pending))
-                self.pending = None
+                vendor = self.network.agents[self.cancelled["provider"]]
+                self.last = vendor.submit(self.cancelled, vendor.produce(self.cancelled))
+                self.cancelled = None
             elif name in SCENARIOS:
                 self.last = SCENARIOS[name]()
             else:

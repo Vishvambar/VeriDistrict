@@ -1,0 +1,602 @@
+{
+  "class-1": {
+    "vendor": "QuickPrep",
+    "target": {
+      "mastered": 5,
+      "skill": "fraction_add",
+      "total": 30,
+      "class_size": 30
+    },
+    "model": "qwen2.5:1.5b",
+    "mode": "llm",
+    "reason": "validated five distinct pairs",
+    "status": "COMPLETE",
+    "elapsed_seconds": 11.455,
+    "auditor": "ComplianceAudit",
+    "verdict": "ACCEPTED",
+    "receipt_valid": true,
+    "pairs": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        3,
+        4
+      ],
+      [
+        1,
+        4,
+        3,
+        4
+      ],
+      [
+        1,
+        5,
+        5,
+        6
+      ],
+      [
+        1,
+        6,
+        1,
+        1
+      ]
+    ],
+    "artifact": {
+      "skill": "fraction_add",
+      "aggregate_hash": "42943e3dea7aa9f983c66aa376335b28f06468d0d706f9f4680fba58afe2e4b7",
+      "mastered": 5,
+      "total": 30,
+      "duration_minutes": 20,
+      "steps": [
+        "explain",
+        "guided_practice",
+        "independent_practice",
+        "check_answers"
+      ],
+      "exercises": [
+        {
+          "op": "add",
+          "left": {
+            "n": 1,
+            "d": 2
+          },
+          "right": {
+            "n": 3,
+            "d": 4
+          },
+          "answer": {
+            "n": 5,
+            "d": 4
+          }
+        },
+        {
+          "op": "add",
+          "left": {
+            "n": 1,
+            "d": 3
+          },
+          "right": {
+            "n": 3,
+            "d": 4
+          },
+          "answer": {
+            "n": 13,
+            "d": 12
+          }
+        },
+        {
+          "op": "add",
+          "left": {
+            "n": 1,
+            "d": 4
+          },
+          "right": {
+            "n": 3,
+            "d": 4
+          },
+          "answer": {
+            "n": 1,
+            "d": 1
+          }
+        },
+        {
+          "op": "add",
+          "left": {
+            "n": 1,
+            "d": 5
+          },
+          "right": {
+            "n": 5,
+            "d": 6
+          },
+          "answer": {
+            "n": 31,
+            "d": 30
+          }
+        },
+        {
+          "op": "add",
+          "left": {
+            "n": 1,
+            "d": 6
+          },
+          "right": {
+            "n": 1,
+            "d": 1
+          },
+          "answer": {
+            "n": 7,
+            "d": 6
+          }
+        }
+      ]
+    },
+    "receipt": {
+      "attempt_id": "attempt-d083fed3182050e2",
+      "provider": "agent:1c1b01d3c70335faa69c6767253816ee676a83b0cb01e154744960fad2d08f73",
+      "auditor": "agent:beceb449cf305d4e98188482bafee98e1c37043a6e79289067dcfb2aa1b2c1d4",
+      "verdict": "ACCEPTED",
+      "artifact_hash": "e2524bc729f42ae3a0662a613ed8debf319cf18170b2419eab1b31e0770969ab",
+      "reasons": [],
+      "issued_at": 1798448279,
+      "signature": "56772e2feeec4cd7fe385fab933576ae07c60f8abc9390d9304b1009382b642d42eb804c88a37586da79f3d5e4e6008b807e01b4bbb5eda8c90ca35261937a03"
+    },
+    "receipt_public_key": "8c864bf359c8264d9cfd8679285a57460e0eded5f4887e246e3ccba119e7f304"
+  },
+  "class-2": {
+    "vendor": "MathCraft",
+    "target": {
+      "mastered": 7,
+      "skill": "fraction_subtract",
+      "total": 30,
+      "class_size": 30
+    },
+    "model": "qwen2.5:1.5b",
+    "mode": "llm",
+    "reason": "validated five distinct pairs",
+    "status": "COMPLETE",
+    "elapsed_seconds": 10.077,
+    "auditor": "ComplianceAudit",
+    "verdict": "ACCEPTED",
+    "receipt_valid": true,
+    "pairs": [
+      [
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        1,
+        2
+      ],
+      [
+        4,
+        1,
+        1,
+        4
+      ],
+      [
+        2,
+        1,
+        1,
+        5
+      ],
+      [
+        4,
+        1,
+        1,
+        6
+      ]
+    ],
+    "artifact": {
+      "skill": "fraction_subtract",
+      "aggregate_hash": "b98fb81450fdc2fdc7f4f8b6707432beaf99e1192887110b00c017c451fc5c74",
+      "mastered": 7,
+      "total": 30,
+      "duration_minutes": 20,
+      "steps": [
+        "explain",
+        "guided_practice",
+        "independent_practice",
+        "check_answers"
+      ],
+      "exercises": [
+        {
+          "op": "sub",
+          "left": {
+            "n": 1,
+            "d": 3
+          },
+          "right": {
+            "n": 1,
+            "d": 3
+          },
+          "answer": {
+            "n": 0,
+            "d": 1
+          }
+        },
+        {
+          "op": "sub",
+          "left": {
+            "n": 1,
+            "d": 3
+          },
+          "right": {
+            "n": 1,
+            "d": 2
+          },
+          "answer": {
+            "n": -1,
+            "d": 6
+          }
+        },
+        {
+          "op": "sub",
+          "left": {
+            "n": 4,
+            "d": 1
+          },
+          "right": {
+            "n": 1,
+            "d": 4
+          },
+          "answer": {
+            "n": 15,
+            "d": 4
+          }
+        },
+        {
+          "op": "sub",
+          "left": {
+            "n": 2,
+            "d": 1
+          },
+          "right": {
+            "n": 1,
+            "d": 5
+          },
+          "answer": {
+            "n": 9,
+            "d": 5
+          }
+        },
+        {
+          "op": "sub",
+          "left": {
+            "n": 4,
+            "d": 1
+          },
+          "right": {
+            "n": 1,
+            "d": 6
+          },
+          "answer": {
+            "n": 23,
+            "d": 6
+          }
+        }
+      ]
+    },
+    "receipt": {
+      "attempt_id": "attempt-e2793117c55888b9",
+      "provider": "agent:59837c271434ee48a553f2920a12fff08d7ca67b54c0b193c1b584e08072cb13",
+      "auditor": "agent:a278bf854b00e995cf25dde1eb4832e6200b13706d9394cb2459d68a94a8c34d",
+      "verdict": "ACCEPTED",
+      "artifact_hash": "c28af3c7989190c3fbc3c976aedabd2ea1006155942ed9adb1a91196f4321b32",
+      "reasons": [],
+      "issued_at": 1798448289,
+      "signature": "a9f0312050598107baa68583971f916b430d75570da0535647ebf5c33c8a5c8ce2298fa82200cb7962c04a59ea96fe1fefb302eaca7df4eb5c79b492fab70a01"
+    },
+    "receipt_public_key": "93ce7c1c747d6f66f19e0447fbdb664b1a997660a1ff952dfac3d76597f6f3eb"
+  },
+  "class-3": {
+    "vendor": "MathCraft",
+    "target": {
+      "mastered": 7,
+      "skill": "fraction_multiply",
+      "total": 30,
+      "class_size": 30
+    },
+    "model": "qwen2.5:1.5b",
+    "mode": "llm",
+    "reason": "validated five distinct pairs",
+    "status": "COMPLETE",
+    "elapsed_seconds": 11.188,
+    "auditor": "ComplianceAudit",
+    "verdict": "ACCEPTED",
+    "receipt_valid": true,
+    "pairs": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        1,
+        3,
+        3,
+        4
+      ],
+      [
+        1,
+        4,
+        3,
+        4
+      ],
+      [
+        1,
+        5,
+        5,
+        6
+      ],
+      [
+        1,
+        6,
+        1,
+        1
+      ]
+    ],
+    "artifact": {
+      "skill": "fraction_multiply",
+      "aggregate_hash": "0868d1931a5c4fd12104d235bf3b92b6747e3d228b645ec90cd82edce2e6cd9e",
+      "mastered": 7,
+      "total": 30,
+      "duration_minutes": 20,
+      "steps": [
+        "explain",
+        "guided_practice",
+        "independent_practice",
+        "check_answers"
+      ],
+      "exercises": [
+        {
+          "op": "mul",
+          "left": {
+            "n": 1,
+            "d": 2
+          },
+          "right": {
+            "n": 3,
+            "d": 4
+          },
+          "answer": {
+            "n": 3,
+            "d": 8
+          }
+        },
+        {
+          "op": "mul",
+          "left": {
+            "n": 1,
+            "d": 3
+          },
+          "right": {
+            "n": 3,
+            "d": 4
+          },
+          "answer": {
+            "n": 1,
+            "d": 4
+          }
+        },
+        {
+          "op": "mul",
+          "left": {
+            "n": 1,
+            "d": 4
+          },
+          "right": {
+            "n": 3,
+            "d": 4
+          },
+          "answer": {
+            "n": 3,
+            "d": 16
+          }
+        },
+        {
+          "op": "mul",
+          "left": {
+            "n": 1,
+            "d": 5
+          },
+          "right": {
+            "n": 5,
+            "d": 6
+          },
+          "answer": {
+            "n": 1,
+            "d": 6
+          }
+        },
+        {
+          "op": "mul",
+          "left": {
+            "n": 1,
+            "d": 6
+          },
+          "right": {
+            "n": 1,
+            "d": 1
+          },
+          "answer": {
+            "n": 1,
+            "d": 6
+          }
+        }
+      ]
+    },
+    "receipt": {
+      "attempt_id": "attempt-6d0d6aa94ccf202e",
+      "provider": "agent:48829a3e95d1c39bbd05245a8b8ae014270362a41ee228054c3d0de2b36079e8",
+      "auditor": "agent:a637139228cc9a83021b1f5996dfd3e55d8e22ff70901573dfd1735896422d6d",
+      "verdict": "ACCEPTED",
+      "artifact_hash": "523edf044142299b519293470db5197b0e9bfa88b0d89273c46f1e7ad58f6e67",
+      "reasons": [],
+      "issued_at": 1798448301,
+      "signature": "3cb4786826e67f7de02d7784637bfcd9ba04bbef9705b241ce163c5cdc5a401116c464596f1eeb7b20f303caa762119df1a33edd8afcf8f5221ce36a9d8b920d"
+    },
+    "receipt_public_key": "3f77bda67619b8d343aae2df3626330a5262c8c2887ad6a08dcf8c619105d58b"
+  },
+  "class-4": {
+    "vendor": "QuickPrep",
+    "target": {
+      "mastered": 4,
+      "skill": "fraction_divide",
+      "total": 30,
+      "class_size": 30
+    },
+    "model": "qwen2.5:1.5b",
+    "mode": "fallback",
+    "reason": "duplicate pair",
+    "status": "COMPLETE",
+    "elapsed_seconds": 16.048,
+    "auditor": "ComplianceAudit",
+    "verdict": "ACCEPTED",
+    "receipt_valid": true,
+    "pairs": [
+      [
+        7,
+        11,
+        1,
+        1
+      ],
+      [
+        1,
+        4,
+        5,
+        12
+      ],
+      [
+        4,
+        5,
+        4,
+        3
+      ],
+      [
+        4,
+        3,
+        2,
+        3
+      ],
+      [
+        7,
+        8,
+        2,
+        5
+      ]
+    ],
+    "artifact": {
+      "skill": "fraction_divide",
+      "aggregate_hash": "eb870b3eb92f420d5632fa1242821a77d8b029bdb2c6c243a4e48ae542ecdb53",
+      "mastered": 4,
+      "total": 30,
+      "duration_minutes": 20,
+      "steps": [
+        "explain",
+        "guided_practice",
+        "independent_practice",
+        "check_answers"
+      ],
+      "exercises": [
+        {
+          "op": "div",
+          "left": {
+            "n": 7,
+            "d": 11
+          },
+          "right": {
+            "n": 1,
+            "d": 1
+          },
+          "answer": {
+            "n": 7,
+            "d": 11
+          }
+        },
+        {
+          "op": "div",
+          "left": {
+            "n": 1,
+            "d": 4
+          },
+          "right": {
+            "n": 5,
+            "d": 12
+          },
+          "answer": {
+            "n": 3,
+            "d": 5
+          }
+        },
+        {
+          "op": "div",
+          "left": {
+            "n": 4,
+            "d": 5
+          },
+          "right": {
+            "n": 4,
+            "d": 3
+          },
+          "answer": {
+            "n": 3,
+            "d": 5
+          }
+        },
+        {
+          "op": "div",
+          "left": {
+            "n": 4,
+            "d": 3
+          },
+          "right": {
+            "n": 2,
+            "d": 3
+          },
+          "answer": {
+            "n": 2,
+            "d": 1
+          }
+        },
+        {
+          "op": "div",
+          "left": {
+            "n": 7,
+            "d": 8
+          },
+          "right": {
+            "n": 2,
+            "d": 5
+          },
+          "answer": {
+            "n": 35,
+            "d": 16
+          }
+        }
+      ]
+    },
+    "receipt": {
+      "attempt_id": "attempt-acdc88e21b44ffe6",
+      "provider": "agent:4e09d2fd4b34eb74100db56cad3d9df58e604268a6cc987069bbbd7400df2daf",
+      "auditor": "agent:695d58eb3b9410bc52a6035509a52b51fb40b0a7a6b2e2e7471dbf942a5e782f",
+      "verdict": "ACCEPTED",
+      "artifact_hash": "5b0c36a4c170ec46ccd52dbe0f7e9f751731659b05814460b5fbfad8bbb38606",
+      "reasons": [],
+      "issued_at": 1798448317,
+      "signature": "87125dcba44214a5c07ad334b41635eb2cecaed7faf7d2f70048e2a8accc5707c7094718f14ae27c083cc57d5e2d1d77d2e320ea46d1129b2d2ffa1d75289c0c"
+    },
+    "receipt_public_key": "ce98b990094f8bac04b17a30bc55cf3a15eb20839d7e263de70b484222e0f451"
+  }
+}

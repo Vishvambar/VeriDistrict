@@ -93,20 +93,28 @@ def calculate(op, left, right):
 
 def build_pack(summary, variant):
     """An offline vendor engine actually generates five rational exercises from its task."""
-    skill = summary["weakest_skill"]
-    stat = target_stats(summary)
-    op = OPERATIONS[skill]
     # Stable, distinct exercise choices for the dataset and provider.
     seed = int(digest({"summary": summary, "variant": variant})[:16], 16)
     rng = Random(seed)
-    exercises = []
+    pairs = []
     seen = set()
-    while len(exercises) < 5:
+    while len(pairs) < 5:
         left = Fraction(rng.randint(1, 8), rng.randint(2, 12))
         right = Fraction(rng.randint(1, 8), rng.randint(2, 12))
         if (left, right) in seen:
             continue
         seen.add((left, right))
+        pairs.append((left, right))
+    return pack_from_pairs(summary, pairs)
+
+
+def pack_from_pairs(summary, pairs):
+    """Only Python assigns the operation, answers and lesson metadata."""
+    skill = summary["weakest_skill"]
+    stat = target_stats(summary)
+    op = OPERATIONS[skill]
+    exercises = []
+    for left, right in pairs:
         exercises.append({"op": op, "left": as_pair(left), "right": as_pair(right),
                           "answer": as_pair(calculate(op, left, right))})
     return {"skill": skill, "aggregate_hash": digest(summary), "mastered": stat["mastered"],
